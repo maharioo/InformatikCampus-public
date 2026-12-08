@@ -1,0 +1,576 @@
+{
+  "id": "D2",
+  "version": 1,
+  "title": "Welcher Beruf passt zu Kim?",
+  "competencies": [
+    "R8-1-K1",
+    "R8-1-K2"
+  ],
+  "topics": [
+    "R8-1-I1"
+  ],
+  "prerequisites": [
+    "D1"
+  ],
+  "duration": "60–90 Minuten, auch in zwei Teilstunden",
+  "badge": {
+    "de": "Berufsscout",
+    "de-einfach": "Berufsscout"
+  },
+  "milestones": [
+    {
+      "id": "vermutung",
+      "section": "discover",
+      "xp": 10,
+      "de": "Treffer vorhersagen",
+      "de-einfach": "Treffer schätzen"
+    },
+    {
+      "id": "filter",
+      "section": "practice",
+      "xp": 20,
+      "de": "Passende Berufe im Portal finden",
+      "de-einfach": "Passende Berufe finden"
+    },
+    {
+      "id": "quellen",
+      "section": "practice",
+      "xp": 20,
+      "de": "Drei Quellen prüfen",
+      "de-einfach": "Drei Quellen prüfen"
+    },
+    {
+      "id": "mediathek",
+      "section": "apply",
+      "xp": 20,
+      "de": "Wissen aus der Mediathek sichern",
+      "de-einfach": "In der Mediathek lernen"
+    },
+    {
+      "id": "produkt",
+      "section": "check",
+      "xp": 20,
+      "de": "Entscheidungskarte mit allen Kriterien prüfen",
+      "de-einfach": "Entscheidungskarte prüfen"
+    },
+    {
+      "id": "quiz",
+      "section": "check",
+      "xp": 10,
+      "de": "Wissenscheck lösen",
+      "de-einfach": "Wissenscheck lösen"
+    }
+  ],
+  "wishes": {
+    "area": "Technik",
+    "place": "beides",
+    "start": 7
+  },
+  "catalog": [
+    {
+      "id": "elektroniker",
+      "title": "Elektroniker/in",
+      "area": "Technik",
+      "place": "beides",
+      "start": 7,
+      "degree": "Quali",
+      "years": 3.5,
+      "pay": 1010,
+      "tasks": "Stromleitungen und Anlagen in Gebäuden planen, verlegen und prüfen",
+      "strengths": [
+        "Sorgfalt",
+        "räumliches Denken"
+      ]
+    },
+    {
+      "id": "anlagenmechaniker",
+      "title": "Anlagenmechaniker/in für Heizung und Sanitär",
+      "area": "Technik",
+      "place": "beides",
+      "start": 7,
+      "degree": "Mittelschulabschluss",
+      "years": 3.5,
+      "pay": 980,
+      "tasks": "Heizungen, Wärmepumpen und Bäder einbauen und warten",
+      "strengths": [
+        "handwerkliches Geschick",
+        "Teamarbeit"
+      ]
+    },
+    {
+      "id": "kfz",
+      "title": "Kfz-Mechatroniker/in",
+      "area": "Technik",
+      "place": "drinnen",
+      "start": 7,
+      "degree": "Quali",
+      "years": 3.5,
+      "pay": 990,
+      "tasks": "Fahrzeuge untersuchen, reparieren und Elektronik prüfen",
+      "strengths": [
+        "Technikinteresse",
+        "Genauigkeit"
+      ]
+    },
+    {
+      "id": "mechatroniker",
+      "title": "Mechatroniker/in",
+      "area": "Technik",
+      "place": "drinnen",
+      "start": 6,
+      "degree": "Mittlere Reife",
+      "years": 3.5,
+      "pay": 1080,
+      "tasks": "Maschinen aus Mechanik und Elektronik bauen und einstellen",
+      "strengths": [
+        "logisches Denken",
+        "Mathe"
+      ]
+    },
+    {
+      "id": "zimmerer",
+      "title": "Zimmerer/Zimmerin",
+      "area": "Handwerk",
+      "place": "draußen",
+      "start": 7,
+      "degree": "Mittelschulabschluss",
+      "years": 3,
+      "pay": 1050,
+      "tasks": "Dachstühle und Holzhäuser bauen",
+      "strengths": [
+        "Schwindelfreiheit",
+        "Kraft"
+      ]
+    },
+    {
+      "id": "baecker",
+      "title": "Bäcker/in",
+      "area": "Handwerk",
+      "place": "drinnen",
+      "start": 3,
+      "degree": "Mittelschulabschluss",
+      "years": 3,
+      "pay": 850,
+      "tasks": "Brot, Brezen und Gebäck herstellen",
+      "strengths": [
+        "Frühaufstehen",
+        "Sauberkeit"
+      ]
+    },
+    {
+      "id": "tischler",
+      "title": "Tischler/in",
+      "area": "Handwerk",
+      "place": "drinnen",
+      "start": 7,
+      "degree": "Mittelschulabschluss",
+      "years": 3,
+      "pay": 900,
+      "tasks": "Möbel und Fenster planen und aus Holz fertigen",
+      "strengths": [
+        "Kreativität",
+        "Genauigkeit"
+      ]
+    },
+    {
+      "id": "gaertner",
+      "title": "Gärtner/in",
+      "area": "Natur",
+      "place": "draußen",
+      "start": 7,
+      "degree": "Mittelschulabschluss",
+      "years": 3,
+      "pay": 900,
+      "tasks": "Pflanzen anbauen, Gärten und Parks pflegen",
+      "strengths": [
+        "Naturinteresse",
+        "Ausdauer"
+      ]
+    },
+    {
+      "id": "verkauf",
+      "title": "Verkäufer/in",
+      "area": "Handel",
+      "place": "drinnen",
+      "start": 8,
+      "degree": "Mittelschulabschluss",
+      "years": 2,
+      "pay": 950,
+      "tasks": "Kundschaft beraten, Ware einräumen und kassieren",
+      "strengths": [
+        "Freundlichkeit",
+        "Rechnen"
+      ]
+    },
+    {
+      "id": "lager",
+      "title": "Fachkraft für Lagerlogistik",
+      "area": "Handel",
+      "place": "beides",
+      "start": 6,
+      "degree": "Mittelschulabschluss",
+      "years": 3,
+      "pay": 1000,
+      "tasks": "Waren annehmen, lagern und Lieferungen zusammenstellen",
+      "strengths": [
+        "Ordnung",
+        "Zuverlässigkeit"
+      ]
+    },
+    {
+      "id": "mfa",
+      "title": "Medizinische/r Fachangestellte/r",
+      "area": "Gesundheit",
+      "place": "drinnen",
+      "start": 7,
+      "degree": "Quali",
+      "years": 3,
+      "pay": 960,
+      "tasks": "In einer Arztpraxis Patientinnen und Patienten betreuen und organisieren",
+      "strengths": [
+        "Einfühlungsvermögen",
+        "Organisation"
+      ]
+    },
+    {
+      "id": "pflege",
+      "title": "Pflegefachmann/Pflegefachfrau",
+      "area": "Gesundheit",
+      "place": "drinnen",
+      "start": 6,
+      "degree": "Mittlere Reife",
+      "years": 3,
+      "pay": 1200,
+      "tasks": "Kranke und alte Menschen pflegen und begleiten",
+      "strengths": [
+        "Verantwortung",
+        "Geduld"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "steckbrief",
+      "purpose": "informieren",
+      "trust": true,
+      "de": {
+        "from": "Berufsportal „Berufe-Kompass“, Stand März 2026",
+        "text": "Elektroniker/in für Energie- und Gebäudetechnik: Ausbildung 3,5 Jahre im Betrieb und in der Berufsschule. Arbeit auf Baustellen und in Gebäuden."
+      },
+      "de-einfach": {
+        "from": "Berufs-Portal „Berufe-Kompass“, März 2026",
+        "text": "Elektroniker/in: Die Ausbildung dauert 3,5 Jahre. Man lernt im Betrieb und in der Berufsschule. Man arbeitet auf Baustellen und in Häusern."
+      }
+    },
+    {
+      "id": "anzeige",
+      "purpose": "werben",
+      "trust": false,
+      "de": {
+        "from": "Anzeige der Firma „Blitz & Co“",
+        "text": "Werde Elektro-Profi bei Blitz & Co! Bei uns bist du schon nach 6 Monaten fertig. Jetzt bewerben!"
+      },
+      "de-einfach": {
+        "from": "Werbung der Firma „Blitz & Co“",
+        "text": "Werde Elektro-Profi bei Blitz & Co! Bei uns bist du nach 6 Monaten fertig. Bewirb dich jetzt!"
+      }
+    },
+    {
+      "id": "kommentar",
+      "purpose": "meinung",
+      "trust": false,
+      "de": {
+        "from": "Kommentar von „user_max07“ unter einem Video",
+        "text": "Elektroniker ist voll langweilig, man zieht nur den ganzen Tag Kabel."
+      },
+      "de-einfach": {
+        "from": "Kommentar von „user_max07“ unter einem Video",
+        "text": "Elektroniker ist langweilig. Man zieht nur Kabel."
+      }
+    }
+  ],
+  "media": [
+    {
+      "id": "gespraech",
+      "title": "Gut vorbereitet ins Vorstellungsgespräch",
+      "subject": "Berufsorientierung",
+      "kind": "Erklärvideo",
+      "minutes": 4,
+      "target": true
+    },
+    {
+      "id": "bewerbung",
+      "title": "Die Bewerbungsmappe",
+      "subject": "Berufsorientierung",
+      "kind": "Arbeitsblatt",
+      "minutes": 10
+    },
+    {
+      "id": "praktikum",
+      "title": "Erste Woche im Praktikum",
+      "subject": "Berufsorientierung",
+      "kind": "Erklärvideo",
+      "minutes": 7
+    },
+    {
+      "id": "prozent",
+      "title": "Prozentrechnung im Alltag",
+      "subject": "Mathematik",
+      "kind": "Erklärvideo",
+      "minutes": 5
+    },
+    {
+      "id": "brief",
+      "title": "Einen formellen Brief schreiben",
+      "subject": "Deutsch",
+      "kind": "Arbeitsblatt",
+      "minutes": 15
+    },
+    {
+      "id": "zellbezug",
+      "title": "Relative und absolute Zellbezüge",
+      "subject": "Informatik",
+      "kind": "Erklärvideo",
+      "minutes": 6
+    },
+    {
+      "id": "quiz-berufe",
+      "title": "Berufe-Quiz Technik",
+      "subject": "Berufsorientierung",
+      "kind": "Quiz",
+      "minutes": 5
+    }
+  ],
+  "language": {
+    "de": {
+      "intro": "Kim aus der 8b muss bis Freitag einen Wunschberuf für das Betriebspraktikum angeben. Wer keine begründete Wahl abgibt, bekommt einen Platz zugeteilt. Du hilfst Kim, im Berufsportal passende Berufe zu finden, Quellen zu prüfen und sich auf das Gespräch im Betrieb vorzubereiten.",
+      "goal": "Ich kann mit einem Informationssystem gezielt Informationen finden, ihre Herkunft prüfen und damit eine Entscheidung begründen.",
+      "discover": "Kim schreibt: „Ich mag Technik und Werkzeug. Ich will drinnen und draußen arbeiten. Und ich will nicht vor 7 Uhr anfangen, weil mein Bus erst um 6:40 Uhr fährt.“ Im Berufsportal stehen zwölf Ausbildungsberufe.",
+      "estimate": "Deine Vermutung: Wie viele der zwölf Berufe passen zu allen drei Wünschen?",
+      "understand": [
+        "Ein Berufsportal ist ein digitales Informationssystem. Die Eingabe sind deine Filter, der Datenbestand sind die Steckbriefe, die Suche vergleicht beides, die Ausgabe ist die Trefferliste.",
+        "Manche Informationssysteme haben einen öffentlichen Bereich und einen geschützten Bereich. Den geschützten Bereich, zum Beispiel die Kurse deiner Klasse, siehst du erst nach der Anmeldung mit deinem Schulkonto.",
+        "In einer Mediathek sind Erklärvideos, Arbeitsblätter und Quizze gespeichert. Mit Filtern findest du schnell das Passende. Erklärvideos zeigen Inhalte mit Bild und Ton.",
+        "Nicht jede Information ist gleich zuverlässig. Frage immer: Wer hat das geschrieben? Wozu? Lässt es sich überprüfen? Ist es aktuell?"
+      ],
+      "try": "Stelle im Berufsportal Kims drei Wünsche als Filter ein. Öffne die Steckbriefe der Treffer und vergleiche zwei Berufe. Notiere zwei Merkmale, an denen Kim die Berufe unterscheiden kann.",
+      "compareTitle": "Vergleich",
+      "sourcesTask": "Kim findet drei Aussagen über den Beruf Elektroniker/in. Bestimme für jede, wozu sie geschrieben wurde, und entscheide, welcher Aussage Kim für die Entscheidung trauen sollte.",
+      "mediaTask": "Melde dich auf der Lernplattform der Schule an. Kims Klassenleitung hat eine Nachricht geschickt. Suche danach in der Mediathek ein Erklärvideo aus der Berufsorientierung, das höchstens 5 Minuten dauert, und sichere das Wichtigste.",
+      "apply": "Für eine Matheprobe findet Kim ein Lernvideo auf einer bekannten Videoplattform und eines in der Mediathek der Lernplattform. Erkläre in drei Sätzen, wie Kim entscheiden kann, welches besser geeignet ist. Verwende mindestens zwei Prüffragen für Quellen.",
+      "product": "Erstelle für Kim eine Entscheidungskarte. Nenne den gewählten Beruf und zwei überprüfbare Merkmale aus dem Steckbrief. Gib an, woher die Information stammt und warum die Quelle zuverlässig ist. Schreibe zwei Dinge auf, die Kim für das Gespräch im Betrieb gelernt hat.",
+      "criteria": [
+        "Ich nenne einen Beruf, der zu Kims drei Wünschen passt.",
+        "Ich nenne zwei Merkmale mit Wert, zum Beispiel Ausbildungsdauer 3,5 Jahre.",
+        "Ich gebe die Quelle an und begründe, warum sie zuverlässig ist.",
+        "Ich nenne zwei Tipps für das Vorstellungsgespräch."
+      ],
+      "check": "Kim stellt den Filter „Arbeitsbeginn ab 7 Uhr“ ein. Warum fehlt Bäcker/in in der Trefferliste?",
+      "options": [
+        "Der Beruf ist nicht im Datenbestand gespeichert.",
+        "Laut Steckbrief beginnt die Arbeit früher als 7 Uhr.",
+        "Das Portal zeigt nur Berufe aus dem Bereich Technik."
+      ],
+      "summary": "Mit Filtern grenzt du den Datenbestand eines Informationssystems gezielt ein. Für eine Entscheidung verwendest du überprüfbare Merkmale aus zuverlässigen Quellen. Lernplattformen mit geschütztem Bereich und Mediathek helfen dir, neues Wissen zu sichern.",
+      "levels": {
+        "basis": "Arbeite die Wünsche nacheinander ab: zuerst Bereich, dann Arbeitsort, dann Arbeitsbeginn. Für den Vergleich nutze die Satzanfänge „Beruf A dauert …, Beruf B dauert …“ und „Kim sollte … wählen, weil …“.",
+        "standard": "Begründe Kims Wahl mit zwei Merkmalen, die man im Steckbrief überprüfen kann, und erkläre, warum Werbung und Kommentare dafür nicht ausreichen.",
+        "profi": "Prüfe zusätzlich: Welcher Beruf käme hinzu, wenn Kim auch nur drinnen arbeiten würde? Erkläre, welcher Wunsch die Trefferliste am stärksten einschränkt."
+      },
+      "result": {
+        "found": "{count} Treffer",
+        "none": "Keine Treffer. Lockere einen Filter.",
+        "estimate": "Deine Vermutung war {estimate}."
+      },
+      "mediaSlides": [
+        "Vorher: Informiere dich über den Betrieb und den Beruf. Was stellt der Betrieb her, was sind typische Aufgaben?",
+        "Weg und Zeit: Plane den Weg vorher und sei etwa zehn Minuten vor dem Termin da. Lege Unterlagen und Fragen bereit.",
+        "Im Gespräch: Begrüße freundlich, schau dein Gegenüber an und erzähle von deinen Stärken mit einem Beispiel aus Schule oder Freizeit.",
+        "Am Ende: Stelle selbst Fragen, zum Beispiel zum Arbeitsbeginn oder zu den Aufgaben im Praktikum. Bedanke dich für das Gespräch."
+      ],
+      "mediaQuestions": [
+        {
+          "text": "Wann solltest du zum Gespräch da sein?",
+          "options": [
+            "Genau zur vereinbarten Uhrzeit",
+            "Etwa zehn Minuten vorher",
+            "Eine Stunde vorher"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Wie erzählst du am besten von einer Stärke?",
+          "options": [
+            "Mit einem Beispiel aus Schule oder Freizeit",
+            "Ich zähle möglichst viele Stärken auf",
+            "Ich warte, bis ich gefragt werde"
+          ],
+          "correct": 0
+        }
+      ],
+      "message": "Nachricht von deiner Klassenleitung: Bitte gebt bis Freitag euren Praktikumswunsch ab. In der Mediathek findet ihr ein kurzes Video zum Vorstellungsgespräch."
+    },
+    "de-einfach": {
+      "intro": "Kim ist in der 8b. Kim braucht bis Freitag einen Beruf für das Praktikum. Ohne gute Begründung bekommt Kim irgendeinen Platz. Hilf Kim. Suche passende Berufe. Prüfe Informationen. Bereite Kim auf das Gespräch vor.",
+      "goal": "Ich kann in einem Informationssystem suchen. Ich kann prüfen, woher eine Information kommt. Ich kann damit eine Wahl begründen.",
+      "discover": "Kim sagt: „Ich mag Technik. Ich will drinnen und draußen arbeiten. Ich will nicht vor 7 Uhr anfangen. Mein Bus fährt erst um 6:40 Uhr.“ Im Berufs-Portal gibt es zwölf Berufe.",
+      "estimate": "Was denkst du: Wie viele Berufe passen zu allen drei Wünschen?",
+      "understand": [
+        "Ein Berufs-Portal ist ein Informationssystem. Eingabe: deine Filter. Datenbestand: die Steckbriefe. Suche: vergleicht beides. Ausgabe: die Trefferliste.",
+        "Manche Seiten haben einen geschützten Bereich. Den siehst du nur nach der Anmeldung. Zum Beispiel die Kurse deiner Klasse.",
+        "In einer Mediathek gibt es Videos, Arbeitsblätter und Quizze. Mit Filtern findest du schnell das Richtige.",
+        "Nicht jede Information stimmt. Frage: Wer schreibt das? Warum? Kann man es prüfen? Ist es neu?"
+      ],
+      "try": "Stelle Kims drei Wünsche als Filter ein. Öffne die Steckbriefe. Vergleiche zwei Berufe. Schreibe zwei Unterschiede auf.",
+      "compareTitle": "Vergleich",
+      "sourcesTask": "Kim findet drei Sätze über den Beruf Elektroniker/in. Warum wurde jeder Satz geschrieben? Welchem Satz kann Kim glauben?",
+      "mediaTask": "Melde dich auf der Lern-Plattform an. Lies die Nachricht. Suche in der Mediathek ein Video zur Berufsorientierung. Es soll höchstens 5 Minuten dauern.",
+      "apply": "Kim lernt für eine Matheprobe. Kim findet ein Video auf einer Video-Plattform und eins in der Mediathek der Schule. Welches ist besser? Schreibe drei Sätze. Nutze zwei Prüffragen.",
+      "product": "Mach für Kim eine Entscheidungskarte. Welcher Beruf? Zwei Merkmale aus dem Steckbrief. Woher kommt die Information? Warum kann man ihr glauben? Zwei Tipps für das Gespräch.",
+      "criteria": [
+        "Ich nenne einen Beruf, der zu Kims Wünschen passt.",
+        "Ich nenne zwei Merkmale mit Wert. Zum Beispiel: Ausbildung 3,5 Jahre.",
+        "Ich sage, woher die Information kommt. Ich sage, warum man ihr glauben kann.",
+        "Ich nenne zwei Tipps für das Gespräch."
+      ],
+      "check": "Kim wählt „Arbeitsbeginn ab 7 Uhr“. Warum fehlt Bäcker/in?",
+      "options": [
+        "Der Beruf ist nicht gespeichert.",
+        "Im Steckbrief steht: Die Arbeit beginnt vor 7 Uhr.",
+        "Das Portal zeigt nur Technik-Berufe."
+      ],
+      "summary": "Mit Filtern suchst du gezielt. Für eine Wahl nimmst du Merkmale, die man prüfen kann. Eine Lern-Plattform mit Mediathek hilft dir beim Lernen.",
+      "levels": {
+        "basis": "Stelle die Wünsche nacheinander ein: Bereich, Arbeitsort, Arbeitsbeginn. Satzanfänge: „Beruf A dauert …, Beruf B dauert …“, „Kim sollte … wählen, weil …“.",
+        "standard": "Begründe Kims Wahl mit zwei Merkmalen aus dem Steckbrief. Erkläre: Warum reichen Werbung und Kommentare nicht?",
+        "profi": "Welcher Beruf kommt dazu, wenn Kim nur drinnen arbeiten will? Welcher Wunsch macht die Liste am kürzesten?"
+      },
+      "result": {
+        "found": "{count} Treffer",
+        "none": "Keine Treffer. Ändere einen Filter.",
+        "estimate": "Du hast {estimate} geschätzt."
+      },
+      "mediaSlides": [
+        "Vorher: Lies über den Betrieb und den Beruf. Was macht der Betrieb?",
+        "Weg und Zeit: Plane den Weg. Sei zehn Minuten vorher da. Nimm deine Fragen mit.",
+        "Im Gespräch: Grüße freundlich. Schau die Person an. Erzähle von einer Stärke mit einem Beispiel.",
+        "Am Ende: Stelle eigene Fragen. Zum Beispiel: Wann fängt die Arbeit an? Bedanke dich."
+      ],
+      "mediaQuestions": [
+        {
+          "text": "Wann bist du beim Gespräch da?",
+          "options": [
+            "Genau zur Uhrzeit",
+            "Zehn Minuten vorher",
+            "Eine Stunde vorher"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Wie erzählst du von einer Stärke?",
+          "options": [
+            "Mit einem Beispiel",
+            "Ich sage viele Stärken auf einmal",
+            "Ich warte, bis jemand fragt"
+          ],
+          "correct": 0
+        }
+      ],
+      "message": "Nachricht von deiner Klassenleitung: Gebt bis Freitag euren Praktikums-Wunsch ab. In der Mediathek gibt es ein kurzes Video zum Gespräch."
+    }
+  },
+  "correctAnswer": 1,
+  "hints": {
+    "filter": {
+      "de": [
+        "Ziel: Am Ende sollen nur Berufe übrig sein, die zu allen drei Wünschen passen. Welcher Wunsch gehört zu welchem Filter?",
+        "Stelle einen Filter nach dem anderen ein und beobachte, wie die Trefferliste kleiner wird.",
+        "Prüfe den Arbeitsbeginn: „nicht vor 7 Uhr“ heißt, dass die Arbeit um 7 Uhr oder später anfängt. Prüfe den Arbeitsort: Kim will beides."
+      ],
+      "de-einfach": [
+        "Am Ende sollen nur passende Berufe übrig sein. Welcher Wunsch passt zu welchem Filter?",
+        "Stelle einen Filter nach dem anderen ein. Schau, wie die Liste kürzer wird.",
+        "„Nicht vor 7 Uhr“ heißt: um 7 Uhr oder später. Beim Ort will Kim beides."
+      ]
+    },
+    "vergleich": {
+      "de": [
+        "Ziel: Zwei Berufe nebeneinander, damit Kim Unterschiede sieht. Welche Angaben im Steckbrief kann man nachprüfen?",
+        "Überprüfbar sind Angaben mit einem Wert, etwa eine Dauer, eine Uhrzeit oder ein Ort. Eine Meinung wie „macht Spaß“ ist nicht überprüfbar.",
+        "Ähnliches Beispiel: Zwei Sportvereine unterscheiden sich darin, dass einer dienstags um 17 Uhr trainiert und der andere donnerstags um 18 Uhr. Suche bei den zwei Berufen ebenso zwei Unterschiede mit Wert und erkläre, welcher für Kim wichtiger ist."
+      ],
+      "de-einfach": [
+        "Zwei Berufe nebeneinander. Welche Angaben kann man prüfen?",
+        "Prüfen kann man Angaben mit einem Wert. Zum Beispiel Dauer, Uhrzeit, Ort. „Macht Spaß“ kann man nicht prüfen.",
+        "Beispiel: Ein Verein trainiert dienstags um 17 Uhr, ein anderer donnerstags um 18 Uhr. Finde bei den Berufen zwei Unterschiede mit Wert. Welcher ist für Kim wichtig?"
+      ]
+    },
+    "quellen": {
+      "de": [
+        "Lies bei jeder Aussage zuerst, wer sie geschrieben hat.",
+        "Frage: Will die Aussage informieren, etwas verkaufen oder eine eigene Meinung sagen?",
+        "Vergleiche die Ausbildungsdauer in der Anzeige mit dem Steckbrief. Was fällt dir auf, und was sagt das über die Anzeige?"
+      ],
+      "de-einfach": [
+        "Lies zuerst: Wer hat das geschrieben?",
+        "Frage: Will der Satz informieren? Will er etwas verkaufen? Ist es eine Meinung?",
+        "Vergleiche die Dauer in der Werbung mit dem Steckbrief. Was fällt dir auf?"
+      ]
+    },
+    "mediathek": {
+      "de": [
+        "Ziel: ein Erklärvideo aus der Berufsorientierung, höchstens 5 Minuten lang. Welche drei Filter brauchst du?",
+        "Stelle Fach, Medienart und Höchstdauer ein. Es bleibt nur wenig übrig.",
+        "Lies alle vier Abschnitte der Erklärkarte, bevor du die Fragen beantwortest. Die Antworten stehen in Abschnitt 2 und 3."
+      ],
+      "de-einfach": [
+        "Du suchst ein Video zur Berufsorientierung. Höchstens 5 Minuten. Welche drei Filter brauchst du?",
+        "Stelle Fach, Art und Dauer ein.",
+        "Lies alle vier Teile der Karte. Die Antworten stehen in Teil 2 und 3."
+      ]
+    },
+    "transfer": {
+      "de": [
+        "Ziel: Kim soll zwischen zwei Lernvideos wählen. Welche Prüffragen für Quellen kennst du?",
+        "Wende die Fragen „Wer hat es gemacht?“ und „Wozu?“ auf beide Videos an. Wer stellt Videos in die Mediathek der Schule?",
+        "Ähnliches Beispiel: Für ein Referat über Bienen vergleicht Ali eine Seite eines Imkervereins mit einem Kommentar in einem Forum. Der Verein nennt Quelle und Datum, der Kommentar nicht. Übertrage diese Überlegung auf Kims zwei Videos."
+      ],
+      "de-einfach": [
+        "Kim wählt zwischen zwei Videos. Welche Prüffragen kennst du?",
+        "Frage bei beiden: Wer hat es gemacht? Wozu? Wer stellt Videos in die Mediathek der Schule?",
+        "Beispiel: Ali vergleicht eine Seite von einem Imker-Verein mit einem Kommentar. Der Verein nennt Quelle und Datum. Der Kommentar nicht. Mach das jetzt für Kims Videos."
+      ]
+    },
+    "produkt": {
+      "de": [
+        "Gehe die vier Kriterien einzeln durch. Welches erfüllt deine Karte schon?",
+        "Nimm die Merkmale aus deinem Vergleich und schreibe sie mit Wert auf. Nenne als Quelle das Berufsportal.",
+        "Für die Tipps: Schau in die Erklärkarte aus der Mediathek und wähle zwei Abschnitte aus."
+      ],
+      "de-einfach": [
+        "Lies die vier Punkte. Welche hast du schon?",
+        "Nimm die Merkmale aus dem Vergleich. Schreibe den Wert dazu. Quelle: das Berufs-Portal.",
+        "Schau in die Karte aus der Mediathek. Nimm zwei Tipps."
+      ]
+    }
+  },
+  "bonus": [
+    {
+      "id": "drinnen",
+      "section": "practice",
+      "reward": "bauhelm",
+      "title": {
+        "de": "Welcher Beruf kommt dazu?",
+        "de-einfach": "Welcher Beruf kommt dazu?"
+      },
+      "rewardLabel": {
+        "de": "Bauhelm",
+        "de-einfach": "Bauhelm"
+      },
+      "task": {
+        "de": "Kim überlegt, auch nur drinnen zu arbeiten. Welcher Technikberuf mit Arbeitsbeginn ab 7 Uhr käme dann zu den bisherigen Treffern hinzu? Prüfe es mit den Filtern.",
+        "de-einfach": "Kim kann sich vorstellen, nur drinnen zu arbeiten. Welcher Technik-Beruf ab 7 Uhr kommt dann dazu? Prüfe es mit den Filtern."
+      }
+    }
+  ]
+}

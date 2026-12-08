@@ -1,0 +1,41 @@
+{
+  "name": "informatikcampus",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env --watch apps/api/server.ts",
+    "dev:web": "vite --host 0.0.0.0",
+    "db:setup": "node --env-file=.env db/setup.ts",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --root .",
+    "start": "node --env-file=.env apps/api/server.ts",
+    "demo:code": "node --env-file=.env db/demo-code.ts"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "@fastify/rate-limit": "^10.3.0",
+    "@fastify/static": "^11.0.0",
+    "@fontsource/pixelify-sans": "5.3.0",
+    "blockly": "12.5.1",
+    "fastify": "^5.6.1",
+    "otpauth": "^9.4.1",
+    "pg": "^8.16.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.5",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.0"
+  }
+}

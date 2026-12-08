@@ -1,0 +1,159 @@
+/*
+ * InformatikCampus Designsystem · Tokens
+ * Dokumentation: docs/DESIGN_SYSTEM.md. Komponenten verwenden nur diese Variablen, keine Rohwerte.
+ */
+:root {
+  color-scheme: light;
+
+  /* Grundfarben */
+  --bg: #f5f7fb;
+  --surface: #fff;
+  --surface-raised: #fff;
+  --text: #17233c;
+  --muted: #43536e;
+  --line: #cbd4e4;
+  --accent: #2448be;
+  --on-accent: #fff;
+  --focus: #6c36bd;
+  --error: #9e2639;
+  --success: #1d7a36;
+  --hero: #15294b;
+  --hero-glow: #3658a9;
+  --on-hero: #fff;
+  --on-hero-muted: #e0eaff;
+
+  /* Lernabschnitte: je eine Farbe für Symbol und Kennzeichnung */
+  --kind-discover: #a15c00;
+  --kind-understand: #5b3fc4;
+  --kind-practice: #0f7a6c;
+  --kind-apply: #c2410c;
+  --kind-check: #1d7a36;
+  --kind-summary: #475569;
+
+  /* Gamification */
+  --xp: #9a6200;
+  --xp-fill: #f2b233;
+  --xp-track: #e8ecf4;
+  --badge: #7a4a00;
+  --toast-bg: #15294b;
+  --toast-text: #fff;
+  --toast-icon: #f2b233;
+
+  /* Abstände im 4-px-Raster */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radien */
+  --radius-s: 0;
+  --radius-m: 0;
+  --radius-l: 0;
+  --radius-xl: 0;
+
+  /* Pixel-Stil: Umriss, harter Schatten, Rastergröße */
+  --outline: #17233c;
+  --drop: #17233c;
+  --pixel: 3px;
+  --pixel-shadow: 4px 4px 0 var(--drop);
+  --pixel-shadow-small: 3px 3px 0 var(--drop);
+
+  /* Schrift: Pixelify Sans (OFL-1.1, lokal) nur für feste Wörter ohne Ziffern; Ziffern, Codes und Titel in --font-label; Fließtext Systemschrift. */
+  --font: system-ui, sans-serif;
+  --font-display: 'Pixelify Sans', ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace;
+  --font-label: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+  --font-code: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-s: .9rem;
+  --text-m: 1rem;
+  --text-l: 1.15rem;
+  --text-xl: 1.4rem;
+
+  /* Bedienung und Bewegung */
+  --target: 44px;
+  --shadow: 0 1px 2px rgb(23 35 60 / .06), 0 6px 18px rgb(23 35 60 / .08);
+  --motion: 160ms steps(4, end);
+
+  font: 100%/1.5 var(--font);
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Dunkel: nach Systemeinstellung (außer bei ausdrücklicher Wahl von Hell) oder bei ausdrücklicher Wahl von Dunkel */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #101827;
+    --surface: #182337;
+    --surface-raised: #1f2c44;
+    --text: #f1f5fc;
+    --muted: #bcc9df;
+    --line: #596986;
+    --accent: #aec0ff;
+    --on-accent: #17233c;
+    --focus: #d8bdff;
+    --error: #ffadb3;
+    --success: #8fe0a5;
+    --hero: #0d1a33;
+    --hero-glow: #2a4685;
+
+    --kind-discover: #ffc36b;
+    --kind-understand: #c6b5ff;
+    --kind-practice: #6fdcc9;
+    --kind-apply: #ffa775;
+    --kind-check: #8fe0a5;
+    --kind-summary: #b8c4d6;
+
+    --xp: #f6c453;
+    --xp-fill: #f2b233;
+    --xp-track: #2b3a55;
+    --badge: #f6c453;
+    --toast-bg: #f1f5fc;
+    --toast-text: #17233c;
+    --toast-icon: #9a6200;
+    --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 6px 18px rgb(0 0 0 / .25);
+    --outline: #93a4cc;
+    --drop: #000000;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #101827;
+  --surface: #182337;
+  --surface-raised: #1f2c44;
+  --text: #f1f5fc;
+  --muted: #bcc9df;
+  --line: #596986;
+  --accent: #aec0ff;
+  --on-accent: #17233c;
+  --focus: #d8bdff;
+  --error: #ffadb3;
+  --success: #8fe0a5;
+  --hero: #0d1a33;
+  --hero-glow: #2a4685;
+
+  --kind-discover: #ffc36b;
+  --kind-understand: #c6b5ff;
+  --kind-practice: #6fdcc9;
+  --kind-apply: #ffa775;
+  --kind-check: #8fe0a5;
+  --kind-summary: #b8c4d6;
+
+  --xp: #f6c453;
+  --xp-fill: #f2b233;
+  --xp-track: #2b3a55;
+  --badge: #f6c453;
+  --toast-bg: #f1f5fc;
+  --toast-text: #17233c;
+  --toast-icon: #9a6200;
+  --shadow: 0 1px 2px rgb(0 0 0 / .3), 0 6px 18px rgb(0 0 0 / .25);
+  --outline: #93a4cc;
+  --drop: #000000;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion: 0ms linear; }
+}

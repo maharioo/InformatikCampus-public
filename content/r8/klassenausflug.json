@@ -1,0 +1,356 @@
+{
+  "id": "T2-T3",
+  "version": 3,
+  "title": "Klassenausflug: Reichen 15 € pro Person?",
+  "competencies": [
+    "R8-2-K1",
+    "R8-2-K2"
+  ],
+  "topics": [
+    "R8-2-I1",
+    "R8-2-I2"
+  ],
+  "prerequisites": [
+    "T1"
+  ],
+  "duration": "45–60 Minuten",
+  "badge": {
+    "de": "Budgetprofi",
+    "de-einfach": "Budgetprofi"
+  },
+  "milestones": [
+    {
+      "id": "estimate",
+      "section": "discover",
+      "xp": 10,
+      "de": "Kosten pro Person schätzen",
+      "de-einfach": "Kosten schätzen"
+    },
+    {
+      "id": "sheet",
+      "section": "practice",
+      "xp": 40,
+      "de": "Budgetblatt besteht alle Testfälle",
+      "de-einfach": "Alle Formeln stimmen"
+    },
+    {
+      "id": "decision",
+      "section": "apply",
+      "xp": 20,
+      "de": "Einen Plan unter 15 € finden",
+      "de-einfach": "Einen Plan unter 15 € finden"
+    },
+    {
+      "id": "product",
+      "section": "check",
+      "xp": 20,
+      "de": "Budgetempfehlung mit allen Kriterien prüfen",
+      "de-einfach": "Tipp schreiben und prüfen"
+    },
+    {
+      "id": "quiz",
+      "section": "check",
+      "xp": 10,
+      "de": "Wissenscheck lösen",
+      "de-einfach": "Wissenscheck lösen"
+    }
+  ],
+  "scenario": {
+    "items": [
+      {
+        "label": "Eintritt Kletterpark",
+        "quantity": 24,
+        "price": 7.5
+      },
+      {
+        "label": "Fahrkarten",
+        "quantity": 24,
+        "price": 4.2
+      },
+      {
+        "label": "Sicherungssets",
+        "quantity": 6,
+        "price": 12
+      }
+    ],
+    "surcharge": 10,
+    "people": 24,
+    "limit": 15
+  },
+  "planOptions": [
+    {
+      "id": "ticket",
+      "set": {
+        "C3": 3.5
+      },
+      "de": "Gruppenfahrkarte: 3,50 € statt 4,20 € pro Person",
+      "de-einfach": "Gruppenticket: 3,50 € statt 4,20 € für jede Person"
+    },
+    {
+      "id": "sets",
+      "set": {
+        "B4": 4
+      },
+      "de": "Nur 4 Sicherungssets leihen, die Gruppen wechseln sich ab",
+      "de-einfach": "Nur 4 Sicherungssets leihen. Die Gruppen wechseln sich ab."
+    },
+    {
+      "id": "buffer",
+      "set": {
+        "G2": 5
+      },
+      "de": "Sicherheitszuschlag auf 5 % senken",
+      "de-einfach": "Weniger Reserve: 5 % statt 10 %"
+    },
+    {
+      "id": "cancel",
+      "whatIf": true,
+      "set": {
+        "B2": 22,
+        "B3": 22,
+        "G3": 22
+      },
+      "de": "Was wäre, wenn zwei Personen kurzfristig absagen?",
+      "de-einfach": "Was passiert, wenn zwei Personen nicht mitfahren?"
+    }
+  ],
+  "language": {
+    "de": {
+      "intro": "Die 8b will in den Kletterpark. Die Eltern haben zugestimmt, wenn der Ausflug höchstens 15 € pro Person kostet. Du baust das Budgetblatt, prüfst die Grenze und gibst der Klassenleitung eine begründete Empfehlung.",
+      "goal": "Ich kann ein Budget mit kopierbaren Formeln aufbauen, damit eine Kostenentscheidung prüfen und erklären, welche Zellbezüge beim Kopieren mitwandern und welche fest bleiben.",
+      "discover": "Für 24 Personen kosten der Eintritt 7,50 € und die Fahrkarte 4,20 € pro Person. Dazu kommen 6 Sicherungssets zu je 12 €. Die Klassenleitung plant 10 % Sicherheitszuschlag ein, falls Preise steigen. Schätze, ohne genau zu rechnen: Reichen 15 € pro Person?",
+      "estimate": "Deine Schätzung pro Person in Euro",
+      "understand": "Eine Formel beginnt mit =. Bei =B2*C2 multiplizierst du den Inhalt von B2 mit dem Inhalt von C2. Ziehst du die Formel mit dem Ausfüllkästchen eine Zeile nach unten, wird daraus =B3*C3. Der relative Bezug wandert mit. $G$2 ist absolut. Beide Dollarzeichen halten die Adresse beim Ausfüllen fest. So zeigen alle Zeilen auf denselben Sicherheitszuschlag. Die Taste $ in der Formel-Leiste setzt die Dollarzeichen für die Adresse an der Schreibmarke.",
+      "try": "Baue das Budgetblatt. Tippe D2 an, dann auf die Bearbeitungsleiste, und schreibe eine Formel. Statt Adressen zu tippen, kannst du die Zellen antippen. Ziehe danach das kleine Quadrat unten rechts an der Markierung bis D4. Mache dasselbe in Spalte E. Vergleiche die Adressen in den ausgefüllten Formeln. Berechne in E5 die Summe und in E6 die Kosten pro Person.",
+      "decide": "Vergleiche das Ergebnis aus E6 mit der Grenze und mit deiner Schätzung. Liegt der Plan darüber, wähle Änderungen aus. Deine Formeln rechnen sofort neu. Finde einen Plan unter 15 € und notiere, was du änderst.",
+      "testInfo": "Die Prüfung testet deine Formeln zusätzlich mit anderen Mengen, Preisen und 0 % Zuschlag. Feste Zahlen statt Zellbezügen fallen dabei auf.",
+      "apply": "Übertrage dein Vorgehen auf den Waffelstand beim Schulfest. In Spalte B stehen die benötigten Mengen, in Spalte C die Preise je Packung, in G2 der Anteil für Servietten und Teller in Prozent. Schreibe auf, welche Formel in D2 und in E2 steht, was beim Kopieren nach unten passiert und welche Adresse fest bleiben muss.",
+      "check": "Du ziehst =D2*(1+$G$2/100) mit dem Ausfüllkästchen eine Zeile nach unten. Welche Formel entsteht?",
+      "product": "Schreibe der Klassenleitung eine kurze Budgetempfehlung. Nenne die Kosten pro Person vor und nach deinen Änderungen und begründe deine Wahl. Erkläre, wie du die Kosten pro Person berechnet hast und warum du nach einer Änderung keine Formel neu schreiben musstest.",
+      "criteria": [
+        "Ich nenne die Kosten pro Person vor und nach meinen Änderungen.",
+        "Ich begründe, warum ich diese Änderungen gewählt habe.",
+        "Ich nenne die Formel für die Kosten pro Person.",
+        "Ich erkläre, warum B2 beim Kopieren mitwandert und $G$2 fest bleibt."
+      ],
+      "summary": "Relative Bezüge verschieben sich beim Ausfüllen und Kopieren. Absolute Bezüge bleiben fest. Weil das Budget mit Zellbezügen rechnet, siehst du nach jeder Änderung sofort, ob die Grenze eingehalten wird.",
+      "levels": {
+        "basis": "Rechenaufträge in Worten: Grundkosten sind Menge mal Einzelpreis. Mit Zuschlag ist der Betrag mal (1 + Prozentwert ÷ 100). Die Summe addiert alle drei Beträge. Pro Person teilt die Summe durch die Personenzahl. Suche zu jedem Wort die passende Zelle. Satzanfänge für die Empfehlung: „Zuerst kostet …“, „Ich ändere …, weil …“, „Danach kostet …“.",
+        "standard": "Schreibe für jede Ergebnisspalte eine kopierbare Formel. Entscheide selbst, welche Adresse fest bleiben muss, und begründe deinen Plan mit den Zahlen aus E6.",
+        "profi": "Vergleiche mindestens zwei Pläne unter 15 €. Prüfe mit der Absage von zwei Personen, ob dein Plan stabil bleibt, und erkläre, warum die Kosten pro Person dann steigen, obwohl weniger Personen mitfahren."
+      },
+      "result": {
+        "over": "Die Grenze von 15 € ist um {diff} überschritten.",
+        "under": "Die Grenze von 15 € ist eingehalten. Es bleiben {diff} pro Person Reserve.",
+        "missing": "Fülle zuerst E6 aus, dann siehst du, ob die Grenze eingehalten wird.",
+        "estimate": "Deine Schätzung lag bei {estimate}."
+      }
+    },
+    "de-einfach": {
+      "intro": "Die 8b will in den Kletterpark. Der Ausflug darf für jede Person höchstens 15 € kosten. Du rechnest die Kosten in einer Tabelle aus. Dann gibst du der Lehrkraft einen Tipp.",
+      "goal": "Ich kann ein Budget mit Formeln rechnen. Ich kann prüfen, ob das Geld reicht. Ich kann erklären, welche Adresse beim Kopieren gleich bleibt.",
+      "discover": "Es fahren 24 Personen mit. Der Eintritt kostet 7,50 € für eine Person. Die Fahrkarte kostet 4,20 € für eine Person. Dazu kommen 6 Sicherungssets für je 12 €. Die Lehrkraft plant 10 % mehr ein, falls etwas teurer wird. Was denkst du: Reichen 15 € für jede Person?",
+      "estimate": "Deine Schätzung für eine Person in Euro",
+      "understand": "Eine Formel beginnt mit =. =B2*C2 bedeutet: Rechne die Zahl in B2 mal die Zahl in C2. Ziehst du die Formel eine Zeile tiefer, steht dort =B3*C3. Das heißt relativer Bezug. Bei $G$2 bleibt die Adresse gleich. Das heißt absoluter Bezug. So nutzen alle Zeilen dieselben 10 %. Die Taste $ setzt die Dollarzeichen für dich.",
+      "try": "Tippe D2 an. Tippe dann oben in die Leiste und schreibe eine Formel. Du kannst Zellen antippen, statt die Adresse zu schreiben. Ziehe das kleine Quadrat unten rechts bis D4. Mache das auch in Spalte E. Schau dir die Adressen an. Rechne in E5 die Summe aus. Rechne in E6 die Kosten für eine Person aus.",
+      "decide": "Vergleiche E6 mit 15 € und mit deiner Schätzung. Ist es zu teuer? Dann wähle Änderungen aus. Die Tabelle rechnet sofort neu. Finde einen Plan unter 15 €. Schreib auf, was du änderst.",
+      "testInfo": "Die Prüfung testet deine Formeln auch mit anderen Zahlen. Schreibst du feste Zahlen statt Adressen, merkt die Prüfung das.",
+      "apply": "Beim Schulfest gibt es einen Waffelstand. In Spalte B stehen die Mengen. In Spalte C stehen die Preise. In G2 steht, wie viel Prozent für Teller und Servietten dazukommen. Welche Formel schreibst du in D2 und E2? Was passiert beim Kopieren? Welche Adresse bleibt gleich?",
+      "check": "Du ziehst =D2*(1+$G$2/100) eine Zeile tiefer. Was steht danach dort?",
+      "product": "Schreibe der Lehrkraft einen kurzen Tipp. Wie viel kostet der Ausflug für eine Person vorher und nachher? Was änderst du und warum? Wie rechnest du die Kosten für eine Person aus? Warum musst du die Formeln nicht neu schreiben?",
+      "criteria": [
+        "Ich nenne die Kosten für eine Person vorher und nachher.",
+        "Ich sage, warum ich diese Änderungen gewählt habe.",
+        "Ich nenne die Formel für die Kosten für eine Person.",
+        "Ich erkläre: B2 wandert beim Kopieren mit, $G$2 bleibt gleich."
+      ],
+      "summary": "Relativ: Die Adresse wandert beim Kopieren mit. Absolut: Die Adresse bleibt stehen. Änderst du eine Zahl, rechnet die Tabelle neu. So siehst du sofort, ob das Geld reicht.",
+      "levels": {
+        "basis": "So rechnest du: Grundkosten = Menge mal Einzelpreis. Mit Zuschlag = Betrag mal (1 + Prozent ÷ 100). Summe = alle drei Beträge zusammen. Pro Person = Summe ÷ Zahl der Personen. Suche für jedes Wort die richtige Zelle. Satzanfänge: „Zuerst kostet …“, „Ich ändere …, weil …“, „Danach kostet …“.",
+        "standard": "Schreibe für jede Ergebnisspalte eine Formel, die du kopieren kannst. Welche Adresse muss gleich bleiben? Begründe deinen Plan mit der Zahl aus E6.",
+        "profi": "Finde zwei Pläne unter 15 €. Teste: Was passiert, wenn zwei Personen nicht mitfahren? Erkläre, warum es dann für jede Person teurer wird."
+      },
+      "result": {
+        "over": "Das ist {diff} zu viel für eine Person.",
+        "under": "Das Geld reicht. Für jede Person bleiben {diff} übrig.",
+        "missing": "Schreibe zuerst eine Formel in E6. Dann siehst du, ob das Geld reicht.",
+        "estimate": "Du hast {estimate} geschätzt."
+      }
+    }
+  },
+  "check": {
+    "options": [
+      "=D2*(1+$G$2/100)",
+      "=D3*(1+$G$2/100)",
+      "=D3*(1+G3/100)"
+    ],
+    "correct": 1
+  },
+  "glossary": {
+    "de": "Eine Zelle ist ein Tabellenfeld. Ihre Adresse besteht aus Spaltenbuchstabe und Zeilennummer. Ein Zellbezug verwendet diese Adresse in einer Formel.",
+    "de-einfach": "Eine Zelle ist ein Feld in der Tabelle. B2 liegt in Spalte B und Zeile 2. B2 ist die Adresse. In einer Formel kannst du die Adresse nutzen."
+  },
+  "hints": {
+    "d-start": {
+      "de": [
+        "Ziel: In D2 sollen die Kosten für den Eintritt aller Personen stehen. Welche zwei Angaben aus Zeile 2 brauchst du dafür?",
+        "Eine Formel beginnt mit =. Statt Zahlen abzutippen, verwendest du Zelladressen. Dann rechnet die Tabelle neu, wenn sich eine Zahl ändert.",
+        "Tippe nach dem = die Zelle mit der Menge an, dann das Malzeichen, dann die Zelle mit dem Einzelpreis. Prüfe am Ergebnis: Passt es zu 24 Personen mal 7,50 €?",
+        "Ähnliches Beispiel aus einer Einkaufsliste: Steht in A4 die Anzahl Hefte und in B4 der Preis pro Heft, dann rechnet =A4*B4 den Gesamtpreis. Übertrage das auf Zeile 2 und erkläre: Warum tippst du keine Zahlen ein?"
+      ],
+      "de-einfach": [
+        "In D2 sollen die Kosten für den Eintritt stehen. Für alle Personen. Welche zwei Zahlen aus Zeile 2 brauchst du?",
+        "Eine Formel beginnt mit =. Du schreibst keine Zahlen. Du nimmst die Adressen der Zellen. Dann rechnet die Tabelle neu.",
+        "Tippe nach dem = die Zelle mit der Menge an. Dann das Malzeichen. Dann die Zelle mit dem Preis. Passt das Ergebnis zu 24 mal 7,50 €?",
+        "Beispiel: Einkaufsliste. In A4 steht die Anzahl Hefte. In B4 steht der Preis für ein Heft. =A4*B4 rechnet den Preis für alle Hefte. Mach das jetzt für Zeile 2. Erkläre: Warum schreibst du keine Zahlen?"
+      ]
+    },
+    "e-start": {
+      "de": [
+        "Ziel: In E2 sollen die Grundkosten aus D2 plus 10 % Sicherheitszuschlag stehen. Wo steht der Zuschlag?",
+        "Etwas um 10 % erhöhen heißt: den Betrag mal 1,10 nehmen. Die 10 stehen in G2, also rechnest du mit 1 + G2 ÷ 100.",
+        "Baue die Formel aus drei Teilen: die Grundkosten aus deiner Zeile, ein Malzeichen und in Klammern 1 + Zuschlag ÷ 100. Denke daran, dass alle Zeilen denselben Zuschlag verwenden sollen.",
+        "Ähnliches Beispiel: Ein Preis in A3 soll um den Prozentwert aus F1 steigen. Dann rechnet =A3*(1+$F$1/100) den neuen Preis. Übertrage das auf E2 und erkläre, wozu die Klammern da sind."
+      ],
+      "de-einfach": [
+        "In E2 sollen die Kosten aus D2 stehen. Dazu kommen 10 % mehr. Wo steht die Zahl 10?",
+        "10 % mehr heißt: Betrag mal 1,10. Die 10 steht in G2. Du rechnest also mit 1 + G2 ÷ 100.",
+        "Die Formel hat drei Teile: Grundkosten aus deiner Zeile. Malzeichen. In Klammern: 1 + Zuschlag ÷ 100. Alle Zeilen brauchen denselben Zuschlag.",
+        "Beispiel: Ein Preis steht in A3. Er soll um die Prozent aus F1 steigen. =A3*(1+$F$1/100) rechnet den neuen Preis. Mach das für E2. Erkläre: Wozu sind die Klammern?"
+      ]
+    },
+    "summe": {
+      "de": [
+        "Ziel: In E5 sollen die Kosten aller drei Positionen zusammen stehen. Welche Zellen gehören dazu?",
+        "Mehrere Zellen untereinander kannst du als Bereich angeben: erste Zelle, Doppelpunkt, letzte Zelle.",
+        "Tippe SUMME in der Formel-Leiste an und ziehe dann mit dem Finger über die drei Beträge mit Zuschlag. Schließe die Klammer.",
+        "Ähnliches Beispiel: =SUMME(B2:B9) addiert alle Zahlen von B2 bis B9. Übertrage das auf E5 und erkläre, was der Doppelpunkt bedeutet."
+      ],
+      "de-einfach": [
+        "In E5 sollen alle Kosten zusammen stehen. Welche Zellen brauchst du?",
+        "Mehrere Zellen untereinander heißen Bereich. Du schreibst: erste Zelle, Doppelpunkt, letzte Zelle.",
+        "Tippe auf SUMME. Ziehe dann mit dem Finger über die drei Beträge. Schließe die Klammer.",
+        "Beispiel: =SUMME(B2:B9) zählt alle Zahlen von B2 bis B9 zusammen. Mach das für E5. Erkläre: Was bedeutet der Doppelpunkt?"
+      ]
+    },
+    "pro-person": {
+      "de": [
+        "Ziel: E6 soll zeigen, wie viel jede Person bezahlen muss. Was musst du dafür auf alle verteilen?",
+        "Gleichmäßig verteilen heißt teilen. Die Personenzahl steht nicht in Spalte E.",
+        "Beginne mit = , tippe die Summe an, dann ÷ und dann die Zelle mit der Personenzahl. Tippe keine 24 ein, sonst stimmt die Rechnung nicht mehr, wenn jemand absagt.",
+        "Ähnliches Beispiel: Eine Pizza kostet laut B8 insgesamt 36 €, in D1 steht die Anzahl der Personen. =B8/D1 zeigt den Anteil pro Person. Übertrage das auf E6 und erkläre, was passiert, wenn sich D1 ändert."
+      ],
+      "de-einfach": [
+        "E6 soll zeigen: Wie viel zahlt eine Person? Was musst du verteilen?",
+        "Verteilen heißt teilen. Die Zahl der Personen steht nicht in Spalte E.",
+        "Schreibe =. Tippe die Summe an. Dann ÷. Dann die Zelle mit der Zahl der Personen. Schreibe keine 24.",
+        "Beispiel: Eine Pizza kostet 36 €. Das steht in B8. In D1 steht die Zahl der Personen. =B8/D1 zeigt den Preis für eine Person. Mach das für E6. Erkläre: Was passiert, wenn D1 sich ändert?"
+      ]
+    },
+    "zahl-statt-bezug": {
+      "de": [
+        "Deine Formel rechnet mit fest eingetippten Zahlen. Die Prüfung ändert die Mengen und Preise. Was passiert dann mit deinem Ergebnis?",
+        "Eine Zelladresse ist wie ein Platzhalter: Die Formel holt sich immer die Zahl, die gerade in der Zelle steht.",
+        "Ersetze jede eingetippte Zahl durch die Zelle, in der sie steht. Tippe die Zelle dazu einfach an."
+      ],
+      "de-einfach": [
+        "Du hast Zahlen eingetippt. Die Prüfung ändert die Zahlen in der Tabelle. Stimmt dein Ergebnis dann noch?",
+        "Eine Adresse holt immer die Zahl aus der Zelle. Auch wenn sich die Zahl ändert.",
+        "Nimm statt jeder Zahl die Zelle, in der sie steht. Tippe die Zelle an."
+      ]
+    },
+    "zeile": {
+      "de": [
+        "Deine Formel verwendet Zellen aus einer anderen Zeile. Zu welcher Position gehört diese Zeile?",
+        "Jede Zeile beschreibt eine Position. Grundkosten und Zuschlag einer Zeile müssen mit den Zahlen derselben Zeile rechnen.",
+        "Tippe die Zelle an und vergleiche die Zeilennummern in der Formel mit der Zeilennummer der Zelle. Fülle danach erneut mit dem Ausfüllkästchen aus."
+      ],
+      "de-einfach": [
+        "Deine Formel nimmt Zahlen aus einer anderen Zeile. Welche Position steht in dieser Zeile?",
+        "Jede Zeile ist eine Position. Rechne nur mit Zahlen aus derselben Zeile.",
+        "Vergleiche die Zahlen in den Adressen mit der Zeile deiner Zelle. Fülle dann neu aus."
+      ]
+    },
+    "fester-bezug": {
+      "de": [
+        "Schau dir die ausgefüllten Formeln in E3 und E4 an. Worauf zeigt dort der Zuschlag?",
+        "Beim Ausfüllen wandern relative Adressen mit. Der Zuschlag steht aber nur einmal, in G2.",
+        "Setze in E2 die Schreibmarke in die Adresse des Zuschlags und tippe die Taste $. Fülle danach erneut nach unten aus und vergleiche E3 und E4.",
+        "Ähnliches Beispiel: In einer Notenliste steht der Bonus in $H$1. Die Formel =B2+$H$1 behält beim Ausfüllen nach unten den Bonus fest, während B2 zu B3 und B4 wird. Erkläre, was jedes der beiden Dollarzeichen festhält."
+      ],
+      "de-einfach": [
+        "Schau in E3 und E4. Auf welche Zelle zeigt der Zuschlag dort?",
+        "Beim Ausfüllen wandern Adressen mit. Der Zuschlag steht aber nur in G2.",
+        "Setze die Schreibmarke in E2 auf die Adresse vom Zuschlag. Tippe auf $. Fülle neu aus. Schau dir E3 und E4 an.",
+        "Beispiel: Ein Bonus steht in $H$1. =B2+$H$1 behält den Bonus beim Ausfüllen. B2 wird zu B3 und B4. Erkläre: Was hält jedes Dollarzeichen fest?"
+      ]
+    },
+    "fehlerwert": {
+      "de": [
+        "In der Zelle steht ein Fehlerwert. Tippe die Zelle an und lies die Erklärung unter der Leiste.",
+        "Ein Fehlerwert entsteht fast immer durch eine Adresse, die auf die falsche Zelle zeigt, zum Beispiel auf einen Text.",
+        "Tippe in die Bearbeitungsleiste. Die farbigen Rahmen zeigen, welche Zellen deine Formel benutzt. Steht in einer davon ein Wort statt einer Zahl?"
+      ],
+      "de-einfach": [
+        "In der Zelle steht ein Fehler. Tippe die Zelle an. Lies die Erklärung.",
+        "Oft zeigt eine Adresse auf die falsche Zelle. Zum Beispiel auf ein Wort.",
+        "Tippe oben in die Leiste. Die bunten Rahmen zeigen die Zellen. Steht in einer ein Wort statt einer Zahl?"
+      ]
+    },
+    "entscheiden": {
+      "de": [
+        "Vergleiche E6 mit 15 €. Um wie viel Euro musst du pro Person sparen?",
+        "Jede Änderung spart an einer anderen Stelle. Probiere eine Änderung aus und schau, wie stark E6 sinkt.",
+        "Eine einzelne Änderung reicht nicht. Kombiniere zwei und überlege, welche Änderung für die Klasse den kleinsten Nachteil hat."
+      ],
+      "de-einfach": [
+        "Vergleiche E6 mit 15 €. Wie viel ist es zu viel?",
+        "Probiere eine Änderung aus. Wie stark wird E6 kleiner?",
+        "Eine Änderung reicht nicht. Nimm zwei. Welche ist für die Klasse am besten?"
+      ]
+    },
+    "transfer": {
+      "de": [
+        "Ziel: Du beschreibst zwei Formeln für den Waffelstand und was beim Ausfüllen passiert. Welche Spalten gibt es dort?",
+        "Ordne zu: Was entspricht beim Waffelstand der Menge, dem Einzelpreis und dem Zuschlag aus dem Budgetblatt?",
+        "Schau dir deine eigenen Formeln in D2 und E2 an. Welche Teile bleiben gleich, welche Adresse muss fest bleiben? Schreibe es mit den Spalten des Waffelstands auf."
+      ],
+      "de-einfach": [
+        "Du schreibst zwei Formeln für den Waffelstand. Welche Spalten gibt es?",
+        "Was ist beim Waffelstand die Menge? Was ist der Preis? Was ist der Zuschlag?",
+        "Schau dir deine Formeln in D2 und E2 an. Welche Adresse muss fest bleiben? Schreibe es für den Waffelstand auf."
+      ]
+    },
+    "produkt": {
+      "de": [
+        "Gehe die vier Kriterien einzeln durch. Welches erfüllt dein Text schon?",
+        "Für die Zahlen: Notiere E6 vor deinen Änderungen und danach. Für die Begründung: Was ist der Vorteil deiner Wahl für die Klasse?",
+        "Für die Erklärung der Bezüge: Beschreibe, was mit B2 und mit $G$2 passiert, wenn du die Formel nach unten ausfüllst."
+      ],
+      "de-einfach": [
+        "Lies die vier Punkte. Welche hast du schon?",
+        "Schreibe E6 vorher und nachher auf. Schreibe, warum deine Wahl gut ist.",
+        "Erkläre: Was passiert mit B2 beim Ausfüllen? Was passiert mit $G$2?"
+      ]
+    }
+  },
+  "bonus": [
+    {
+      "id": "absage",
+      "section": "apply",
+      "reward": "kletterhelm",
+      "title": {
+        "de": "Plan trotz zweier Absagen",
+        "de-einfach": "Plan mit zwei Absagen"
+      },
+      "rewardLabel": {
+        "de": "Kletterhelm",
+        "de-einfach": "Kletterhelm"
+      },
+      "task": {
+        "de": "Kurz vor dem Ausflug sagen zwei Personen ab. Die Fixkosten bleiben, aber es teilen sich weniger Personen die Kosten. Finde einen Plan, der auch dann höchstens 15 € pro Person kostet. Schalte dazu „Was wäre, wenn …“ ein und kombiniere Änderungen.",
+        "de-einfach": "Zwei Personen fahren nicht mit. Dann wird es für jede Person teurer. Finde einen Plan, der trotzdem höchstens 15 € kostet. Schalte „Was passiert, wenn …“ ein. Kombiniere Änderungen."
+      }
+    }
+  ]
+}

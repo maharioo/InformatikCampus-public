@@ -1,0 +1,518 @@
+{
+  "id": "D4",
+  "version": 1,
+  "title": "Was verraten Noas Datenspuren?",
+  "competencies": [
+    "R8-1-K3"
+  ],
+  "topics": [
+    "R8-1-I2"
+  ],
+  "prerequisites": [
+    "D3"
+  ],
+  "duration": "60–90 Minuten, auch in zwei Teilstunden",
+  "badge": {
+    "de": "Spurenleser",
+    "de-einfach": "Spurenleser"
+  },
+  "milestones": [
+    {
+      "id": "vermutung",
+      "section": "discover",
+      "xp": 10,
+      "de": "Datenspuren einschätzen",
+      "de-einfach": "Spuren einschätzen"
+    },
+    {
+      "id": "profil",
+      "section": "practice",
+      "xp": 20,
+      "de": "Rückschlüsse im Profil-Labor finden",
+      "de-einfach": "Rückschlüsse finden"
+    },
+    {
+      "id": "filterblase",
+      "section": "practice",
+      "xp": 20,
+      "de": "Filterblase beobachten und auflösen",
+      "de-einfach": "Filterblase erleben"
+    },
+    {
+      "id": "schutz",
+      "section": "apply",
+      "xp": 20,
+      "de": "Passende Schutzmaßnahmen wählen",
+      "de-einfach": "Schutz wählen"
+    },
+    {
+      "id": "produkt",
+      "section": "check",
+      "xp": 20,
+      "de": "Erklärkarte mit allen Kriterien prüfen",
+      "de-einfach": "Erklärkarte prüfen"
+    },
+    {
+      "id": "quiz",
+      "section": "check",
+      "xp": 10,
+      "de": "Wissenscheck lösen",
+      "de-einfach": "Wissenscheck lösen"
+    }
+  ],
+  "bonus": [
+    {
+      "id": "abschalten",
+      "section": "practice",
+      "reward": "antenne",
+      "title": {
+        "de": "Eine Quelle abschalten",
+        "de-einfach": "Eine Quelle abschalten"
+      },
+      "rewardLabel": {
+        "de": "Funkantenne",
+        "de-einfach": "Funkantenne"
+      },
+      "task": {
+        "de": "Noa möchte verhindern, dass eine Firma Wohnort oder Schule errät, und dabei auf möglichst wenig verzichten. Welche eine Datenquelle muss Noa dafür abschalten?",
+        "de-einfach": "Die Firma soll weder Wohnort noch Schule erraten. Noa will nur eine Quelle abschalten. Welche?"
+      }
+    }
+  ],
+  "bonusAnswer": "standort",
+  "sources": [
+    {
+      "id": "standort",
+      "label": "Standortdaten"
+    },
+    {
+      "id": "suche",
+      "label": "Suchanfragen"
+    },
+    {
+      "id": "likes",
+      "label": "Likes und Videos"
+    },
+    {
+      "id": "zeiten",
+      "label": "Nutzungszeiten"
+    }
+  ],
+  "traces": [
+    {
+      "source": "standort",
+      "text": "Mo–Fr 7:45 bis 13:00 Uhr: Gelände der Mittelschule Musterstadt-Nord"
+    },
+    {
+      "source": "standort",
+      "text": "Jeden Abend ab 18 Uhr: Lindenweg, Musterstadt-Nord"
+    },
+    {
+      "source": "standort",
+      "text": "Dienstag 17:00 bis 18:30 Uhr: Sportplatz des FC Musterstadt"
+    },
+    {
+      "source": "suche",
+      "text": "„Prozentrechnung Probe 8. Klasse“"
+    },
+    {
+      "source": "suche",
+      "text": "„Fußballschuhe Größe 39 günstig“"
+    },
+    {
+      "source": "suche",
+      "text": "„Praktikum Kfz Musterstadt“"
+    },
+    {
+      "source": "likes",
+      "text": "Gefällt mir: Video „10 Tricks am Ball“"
+    },
+    {
+      "source": "likes",
+      "text": "Abonniert: Kanal „Torwart-Training“"
+    },
+    {
+      "source": "likes",
+      "text": "Gefällt mir: Video „Mein erster Tag in der Werkstatt“"
+    },
+    {
+      "source": "zeiten",
+      "text": "App-Nutzung täglich bis etwa 23:30 Uhr"
+    },
+    {
+      "source": "zeiten",
+      "text": "Mo–Fr zwischen 8 und 13 Uhr keine Nutzung"
+    },
+    {
+      "source": "zeiten",
+      "text": "Am Wochenende Nutzung ab 11 Uhr"
+    }
+  ],
+  "conclusions": [
+    {
+      "id": "wohnort",
+      "needs": [
+        "standort",
+        "zeiten"
+      ],
+      "de": "Noa wohnt vermutlich am Lindenweg in Musterstadt-Nord.",
+      "de-einfach": "Noa wohnt wohl am Lindenweg.",
+      "ad": {
+        "de": "Pizzadienst liefert in Musterstadt-Nord",
+        "de-einfach": "Pizza-Lieferung in deiner Nähe"
+      }
+    },
+    {
+      "id": "schule",
+      "needs": [
+        "standort",
+        "suche"
+      ],
+      "de": "Noa geht vermutlich in die 8. Klasse der Mittelschule Musterstadt-Nord.",
+      "de-einfach": "Noa geht wohl in die 8. Klasse der Mittelschule Nord.",
+      "ad": {
+        "de": "Nachhilfe Mathe für die 8. Klasse in Musterstadt",
+        "de-einfach": "Mathe-Nachhilfe für die 8. Klasse"
+      }
+    },
+    {
+      "id": "verein",
+      "needs": [
+        "standort",
+        "likes"
+      ],
+      "de": "Noa spielt beim FC Musterstadt Fußball, vermutlich als Torwart, Training dienstags.",
+      "de-einfach": "Noa spielt Fußball beim FC Musterstadt. Wohl im Tor. Training am Dienstag.",
+      "ad": {
+        "de": "Fußballcamp für Torleute in den Ferien",
+        "de-einfach": "Ferien-Camp für Torleute"
+      }
+    },
+    {
+      "id": "kauf",
+      "needs": [
+        "suche",
+        "likes"
+      ],
+      "de": "Noa will bald Fußballschuhe in Größe 39 kaufen.",
+      "de-einfach": "Noa will bald Fußballschuhe kaufen. Größe 39.",
+      "ad": {
+        "de": "Fußballschuhe Größe 39 – nur heute 20 % billiger",
+        "de-einfach": "Fußballschuhe Größe 39 – heute billiger"
+      }
+    },
+    {
+      "id": "beruf",
+      "needs": [
+        "suche",
+        "likes"
+      ],
+      "de": "Noa interessiert sich für ein Praktikum in einer Kfz-Werkstatt.",
+      "de-einfach": "Noa möchte ein Praktikum in einer Auto-Werkstatt.",
+      "ad": {
+        "de": "Autohaus Musterstadt sucht Praktikantinnen und Praktikanten",
+        "de-einfach": "Ein Autohaus sucht Leute für ein Praktikum"
+      }
+    },
+    {
+      "id": "schlaf",
+      "needs": [
+        "zeiten",
+        "likes"
+      ],
+      "de": "Noa schaut abends lange Videos und geht spät schlafen.",
+      "de-einfach": "Noa schaut abends lange Videos. Noa schläft spät.",
+      "ad": {
+        "de": "Energydrink für lange Nächte",
+        "de-einfach": "Energydrink für lange Nächte"
+      }
+    }
+  ],
+  "feed": {
+    "topics": [
+      "Fußball",
+      "Musik",
+      "Gaming",
+      "Natur",
+      "Nachrichten",
+      "Kochen"
+    ],
+    "items": {
+      "Fußball": [
+        "Die besten Paraden der Woche",
+        "Torwart-Training für zu Hause",
+        "Interview mit einer Jugendtrainerin",
+        "Elfmeter: So entscheiden Torleute",
+        "Die verrücktesten Tore im Jugendfußball",
+        "Aufwärmen wie die Profis"
+      ],
+      "Musik": [
+        "Neuer Song einer Schülerband",
+        "So klingt ein Beat aus Alltagsgeräuschen",
+        "Konzert im Jugendtreff",
+        "Gitarre lernen in zehn Minuten",
+        "Wie entsteht ein Hit?",
+        "Chor-Projekt der Mittelschule"
+      ],
+      "Gaming": [
+        "Pixel-Spiel selbst gebaut",
+        "Turnier-Tipps für Anfänger",
+        "Retro-Spiele im Vergleich",
+        "Die besten Koop-Spiele",
+        "Wie viel Spielzeit ist gesund?",
+        "Level-Design mit Pixeln"
+      ],
+      "Natur": [
+        "Bienen im Schulgarten",
+        "Wie entsteht ein Gewitter?",
+        "Igel im Herbst helfen",
+        "Warum Blätter bunt werden",
+        "Fledermäuse in der Stadt",
+        "Ein Teich im Schulgarten"
+      ],
+      "Nachrichten": [
+        "Neuer Radweg in Musterstadt",
+        "Was der Stadtrat beschlossen hat",
+        "Schulen bekommen neue Tablets",
+        "Jugendparlament gewählt",
+        "Neue Buslinie zum Jugendtreff",
+        "Hochwasser-Schutz an der Isar"
+      ],
+      "Kochen": [
+        "Pausenbrot in fünf Minuten",
+        "Pizza aus der Pfanne",
+        "Smoothie ohne Zucker",
+        "Wraps für die Pause",
+        "Kuchen ohne Backofen",
+        "Gemüse-Chips selbst gemacht"
+      ]
+    },
+    "perDay": 6
+  },
+  "risks": [
+    {
+      "id": "standort",
+      "answer": "standort",
+      "de": "Eine App kennt deinen Wohnort, weil sie Standort und Uhrzeiten verbindet.",
+      "de-einfach": "Eine App weiß, wo du wohnst. Sie verbindet Ort und Uhrzeit."
+    },
+    {
+      "id": "suche",
+      "answer": "suche",
+      "de": "Eine Suchmaschine sammelt deine Suchanfragen zu einem Interessenprofil.",
+      "de-einfach": "Eine Suchmaschine sammelt alles, was du suchst."
+    },
+    {
+      "id": "blase",
+      "answer": "blase",
+      "de": "Dein Feed zeigt fast nur noch ein Thema.",
+      "de-einfach": "Du siehst fast nur noch ein Thema."
+    },
+    {
+      "id": "konto",
+      "answer": "konto",
+      "de": "Du bleibst überall angemeldet, und Firmen verknüpfen deine Spuren über dein Konto.",
+      "de-einfach": "Du bist überall angemeldet. Firmen verbinden deine Spuren."
+    }
+  ],
+  "measures": {
+    "standort": {
+      "de": "Standortzugriff nur während der Nutzung erlauben oder ausschalten",
+      "de-einfach": "Standort nur bei Nutzung erlauben oder ausschalten"
+    },
+    "suche": {
+      "de": "Eine Suchmaschine nutzen, die Suchanfragen nicht speichert",
+      "de-einfach": "Eine Suchmaschine nutzen, die nichts speichert"
+    },
+    "blase": {
+      "de": "Personalisierung ausschalten und bewusst andere Quellen lesen",
+      "de-einfach": "Personalisierung ausschalten und Neues lesen"
+    },
+    "konto": {
+      "de": "Nach dem Surfen abmelden und Cookies löschen",
+      "de-einfach": "Nach dem Surfen abmelden und Cookies löschen"
+    },
+    "falle": {
+      "de": "Nur noch kostenlose Apps verwenden",
+      "de-einfach": "Nur noch kostenlose Apps nutzen"
+    }
+  },
+  "profileQuestion": {
+    "target": "wohnort"
+  },
+  "correctAnswer": 1,
+  "language": {
+    "de": {
+      "intro": "Noa nutzt eine Woche lang kostenlose Apps: eine Fan-App, eine Videoplattform und eine Suchmaschine. Jede Nutzung hinterlässt kleine Datenspuren. Du untersuchst im Profil-Labor, was eine Firma aus diesen Spuren schließen kann, warum Noas Feed immer einseitiger wird und wie Noa sich schützen kann.",
+      "goal": "Ich kann erklären, warum verknüpfte Daten mehr verraten als einzelne, und passende Schutzmaßnahmen begründen.",
+      "discover": "Große Internetfirmen, oft Big Tech genannt, sammeln sehr viele Daten über die Nutzung ihrer Dienste. Man spricht von Big Data. Hier siehst du zwölf von Noas Datenspuren aus einer Woche. Jede wirkt für sich harmlos.",
+      "estimate": "Deine Einschätzung: Was kann eine Firma aus diesen Spuren über Noa erfahren?",
+      "estimateOptions": [
+        "Kaum etwas, die Spuren sind zu harmlos",
+        "Einzelne Interessen von Noa",
+        "Wohnort, Schule, Hobbys und Pläne von Noa"
+      ],
+      "understand": [
+        "Ein Algorithmus ist eine genaue Anleitung, die ein Computer Schritt für Schritt ausführt. Firmen nutzen Algorithmen, um in großen Datenmengen Muster zu finden.",
+        "Werden Daten aus verschiedenen Quellen verknüpft, entstehen Rückschlüsse, die keine einzelne Spur verrät. So entsteht ein Profil einer Person.",
+        "Mit diesem Profil wird personalisierte Werbung angezeigt. Sie passt zu Interessen, Ort und Plänen und soll zum Kaufen verleiten.",
+        "Auch Feeds werden personalisiert. Wer immer Ähnliches anklickt, bekommt immer mehr davon zu sehen. So kann eine Filterblase entstehen, in der andere Themen und Meinungen kaum noch vorkommen."
+      ],
+      "profileTask": "Schalte im Profil-Labor Datenquellen ein und aus. Beobachte, welche Rückschlüsse die Firma ziehen kann und welche Werbung Noa dann sieht. Finde mindestens vier Rückschlüsse.",
+      "profileQuestion": "Welche zwei Datenquellen verraten zusammen Noas Wohnort?",
+      "single": "Aus einer Quelle allein lässt sich hier nichts Sicheres schließen. Schalte eine zweite Quelle dazu.",
+      "none": "Schalte mindestens zwei Datenquellen ein.",
+      "feedTask": "Noa liest jeden Tag den Feed der Videoplattform. Tippe bei den Beiträgen, die Noa gefallen, auf „Gefällt mir“ und wechsle zum nächsten Tag. Beobachte, wie sich die Themen verändern. Schalte danach die Personalisierung aus und vergleiche.",
+      "riskTask": "Ordne jedem Risiko die passende Schutzmaßnahme zu. Eine Maßnahme passt zu keinem Risiko.",
+      "apply": "Pavel meint: „Personalisierte Werbung ist doch ein Vorteil. Ich sehe nur Sachen, die mich interessieren.“ Beurteile Pavels Aussage in drei Sätzen. Nenne einen Vorteil und zwei Nachteile.",
+      "product": "Schreibe eine Erklärkarte „Wie aus vielen kleinen Daten ein Profil wird“. Zeige an einem Beispiel aus dem Labor, wie zwei Datenquellen zusammen einen Rückschluss ergeben. Erkläre eine Folge für Noa, etwa Werbung oder eine Filterblase, und begründe zwei passende Schutzmaßnahmen.",
+      "criteria": [
+        "Ich nenne zwei Datenquellen und den Rückschluss, der aus beiden zusammen entsteht.",
+        "Ich erkläre, warum dieser Rückschluss aus einer Quelle allein nicht möglich wäre.",
+        "Ich beschreibe eine Folge für Noa.",
+        "Ich begründe zwei Schutzmaßnahmen, die zu den Quellen passen."
+      ],
+      "check": "Warum ist das Verknüpfen mehrerer Datenquellen heikler als eine einzelne Datenquelle?",
+      "options": [
+        "Weil dabei mehr Speicherplatz gebraucht wird.",
+        "Weil erst die Kombination Rückschlüsse erlaubt, die keine einzelne Spur verrät.",
+        "Weil verknüpfte Daten automatisch gelöscht werden."
+      ],
+      "summary": "Einzelne Datenspuren wirken harmlos. Verknüpft ergeben sie ein Profil mit Wohnort, Schule, Interessen und Plänen. Algorithmen nutzen es für personalisierte Werbung und personalisierte Feeds, die zu Filterblasen führen können. Weniger Datenquellen, abgemeldetes Surfen, Suchmaschinen ohne Speicherung und bewusst vielfältige Quellen schützen dich.",
+      "levels": {
+        "basis": "Schalte immer genau zwei Datenquellen ein und lies, was die Firma daraus schließt. Satzanfänge: „Aus … und … schließt die Firma …“, „Das ist ein Problem, weil …“, „Ich schütze mich, indem …“.",
+        "standard": "Erkläre an einem Beispiel, warum zwei harmlose Spuren zusammen mehr verraten als jede für sich.",
+        "profi": "Untersuche, welche Datenquelle an den meisten Rückschlüssen beteiligt ist, und begründe, welche Schutzmaßnahme deshalb am wirksamsten wäre."
+      },
+      "labels": {
+        "sources": "Datenquellen",
+        "conclusions": "Was die Firma schließt",
+        "ads": "Werbung, die Noa jetzt sieht",
+        "day": "Tag",
+        "like": "Gefällt mir",
+        "liked": "Gefällt dir",
+        "nextDay": "Nächster Tag",
+        "personal": "Personalisierung",
+        "topics": "Themen im Feed heute",
+        "found": "Gefundene Rückschlüsse"
+      }
+    },
+    "de-einfach": {
+      "intro": "Noa nutzt eine Woche lang Apps: eine Fan-App, eine Video-App und eine Suchmaschine. Dabei entstehen kleine Datenspuren. Du findest heraus: Was weiß eine Firma dann über Noa? Warum sieht Noa immer das Gleiche? Wie kann Noa sich schützen?",
+      "goal": "Ich kann erklären, warum verbundene Daten mehr verraten. Ich kann sagen, wie man sich schützt.",
+      "discover": "Große Internet-Firmen heißen oft Big Tech. Sie sammeln sehr viele Daten. Das nennt man Big Data. Hier siehst du zwölf Spuren von Noa aus einer Woche. Jede Spur wirkt harmlos.",
+      "estimate": "Was denkst du: Was kann eine Firma über Noa erfahren?",
+      "estimateOptions": [
+        "Kaum etwas",
+        "Ein paar Hobbys von Noa",
+        "Wohnort, Schule, Hobbys und Pläne"
+      ],
+      "understand": [
+        "Ein Algorithmus ist eine genaue Anleitung für den Computer. Firmen finden damit Muster in vielen Daten.",
+        "Verbindet man Daten aus verschiedenen Quellen, erfährt man mehr. So entsteht ein Profil von einer Person.",
+        "Mit dem Profil zeigt man dir Werbung, die zu dir passt. Du sollst etwas kaufen.",
+        "Auch dein Feed passt sich an. Klickst du immer Ähnliches, siehst du immer mehr davon. Das nennt man Filterblase."
+      ],
+      "profileTask": "Schalte im Labor Datenquellen an und aus. Was erfährt die Firma? Welche Werbung sieht Noa? Finde mindestens vier Dinge.",
+      "profileQuestion": "Welche zwei Quellen verraten zusammen, wo Noa wohnt?",
+      "single": "Eine Quelle allein verrät hier nichts Sicheres. Schalte eine zweite dazu.",
+      "none": "Schalte mindestens zwei Quellen an.",
+      "feedTask": "Noa schaut jeden Tag Videos. Tippe bei Videos, die Noa mag, auf „Gefällt mir“. Gehe dann zum nächsten Tag. Was passiert mit den Themen? Schalte danach die Personalisierung aus.",
+      "riskTask": "Was schützt bei welchem Risiko? Eine Antwort passt nirgends.",
+      "apply": "Pavel sagt: „Werbung, die zu mir passt, ist doch gut. Ich sehe nur, was mich interessiert.“ Hat Pavel recht? Schreibe drei Sätze. Nenne einen Vorteil und zwei Nachteile.",
+      "product": "Schreibe eine Erklärkarte: Wie wird aus vielen kleinen Daten ein Profil? Nimm ein Beispiel aus dem Labor: zwei Quellen und was man daraus erfährt. Was bedeutet das für Noa? Nenne zwei Wege, wie man sich schützt.",
+      "criteria": [
+        "Ich nenne zwei Quellen und was man aus beiden zusammen erfährt.",
+        "Ich erkläre, warum eine Quelle allein nicht reicht.",
+        "Ich sage, was das für Noa bedeutet.",
+        "Ich nenne zwei passende Wege, wie man sich schützt."
+      ],
+      "check": "Warum ist es schlimmer, wenn mehrere Datenquellen verbunden werden?",
+      "options": [
+        "Es braucht mehr Speicher.",
+        "Erst zusammen verraten die Spuren mehr als jede allein.",
+        "Verbundene Daten werden sofort gelöscht."
+      ],
+      "summary": "Eine Spur allein wirkt harmlos. Viele Spuren zusammen verraten Wohnort, Schule und Hobbys. Firmen nutzen das für Werbung und für deinen Feed. So kann eine Filterblase entstehen. Schütze dich: weniger Daten teilen, abmelden, Suchmaschinen ohne Speicher und viele verschiedene Quellen lesen.",
+      "levels": {
+        "basis": "Schalte immer genau zwei Quellen an. Lies, was die Firma erfährt. Satzanfänge: „Aus … und … erfährt die Firma …“, „Das ist schlecht, weil …“, „Ich schütze mich, indem …“.",
+        "standard": "Erkläre an einem Beispiel: Warum verraten zwei harmlose Spuren zusammen mehr?",
+        "profi": "Welche Quelle steckt in den meisten Rückschlüssen? Welcher Schutz hilft deshalb am meisten?"
+      },
+      "labels": {
+        "sources": "Datenquellen",
+        "conclusions": "Was die Firma erfährt",
+        "ads": "Werbung für Noa",
+        "day": "Tag",
+        "like": "Gefällt mir",
+        "liked": "Gefällt dir",
+        "nextDay": "Nächster Tag",
+        "personal": "Personalisierung",
+        "topics": "Themen heute",
+        "found": "Gefundene Rückschlüsse"
+      }
+    }
+  },
+  "hints": {
+    "profil": {
+      "de": [
+        "Ziel: Finde heraus, welche Rückschlüsse erst durch zwei Quellen zusammen möglich werden. Wie viele Quellen hast du gerade eingeschaltet?",
+        "Probiere die Paare systematisch: Halte eine Quelle eingeschaltet und schalte nacheinander jede andere dazu.",
+        "Für den Wohnort braucht die Firma einen Ort und einen Hinweis, wann Noa dort ist. Welche Quelle liefert Orte, welche Uhrzeiten?"
+      ],
+      "de-einfach": [
+        "Finde heraus, was erst zwei Quellen zusammen verraten. Wie viele Quellen sind an?",
+        "Lass eine Quelle an. Schalte nacheinander jede andere dazu.",
+        "Für den Wohnort braucht man einen Ort und eine Uhrzeit. Welche Quelle hat Orte? Welche hat Uhrzeiten?"
+      ]
+    },
+    "filterblase": {
+      "de": [
+        "Ziel: Du beobachtest, wie der Feed aus Noas Likes lernt. Was passiert, wenn Noa nur ein Thema mag?",
+        "Tippe an mehreren Tagen nur bei einem Thema auf „Gefällt mir“ und schau auf die Themenleiste.",
+        "Ähnliches Beispiel: Wer in der Mensa immer Nudeln wählt und der Koch nur noch Nudeln kocht, merkt nicht mehr, welche anderen Gerichte es gäbe. Schalte die Personalisierung aus und vergleiche die Themen."
+      ],
+      "de-einfach": [
+        "Du siehst, wie der Feed von Noas Likes lernt. Was passiert, wenn Noa nur ein Thema mag?",
+        "Tippe an mehreren Tagen nur bei einem Thema auf „Gefällt mir“. Schau auf die Leiste.",
+        "Beispiel: Du nimmst in der Mensa immer Nudeln. Dann kocht der Koch nur noch Nudeln. Schalte die Personalisierung aus. Was ändert sich?"
+      ]
+    },
+    "schutz": {
+      "de": [
+        "Lies jedes Risiko und frage: Welche Daten sind hier das Problem?",
+        "Eine passende Maßnahme verhindert, dass genau diese Daten entstehen oder verknüpft werden.",
+        "Prüfe die übrig gebliebene Maßnahme: Verringert sie wirklich Datenspuren, oder bezahlt man bei kostenlosen Apps oft gerade mit Daten?"
+      ],
+      "de-einfach": [
+        "Frage bei jedem Risiko: Welche Daten sind das Problem?",
+        "Der passende Schutz verhindert genau diese Daten.",
+        "Schau dir die letzte Antwort an: Machen kostenlose Apps weniger Spuren? Oft bezahlt man dort mit Daten."
+      ]
+    },
+    "transfer": {
+      "de": [
+        "Ziel: Du wägst Vorteil und Nachteile ab. Was ist für Pavel an passender Werbung angenehm?",
+        "Für Nachteile denke an das Profil im Labor und an den Feed: Was erfährt die Firma, und was sieht Pavel nicht mehr?",
+        "Ähnliches Beispiel: Ein Verkäufer, der dich beim Einkaufen begleitet und alles notiert, kann dir passende Angebote machen. Was spricht trotzdem dagegen? Übertrage das auf Pavels Aussage."
+      ],
+      "de-einfach": [
+        "Was ist an passender Werbung gut für Pavel?",
+        "Denke an das Labor und an den Feed. Was weiß die Firma? Was sieht Pavel nicht mehr?",
+        "Beispiel: Ein Verkäufer geht mit dir einkaufen und schreibt alles auf. Er kann dir passende Angebote machen. Was ist daran schlecht? Mach das jetzt für Pavel."
+      ]
+    },
+    "produkt": {
+      "de": [
+        "Gehe die vier Kriterien einzeln durch. Welches erfüllt deine Karte schon?",
+        "Nimm einen Rückschluss aus dem Labor und schreibe die zwei Quellen dazu. Schalte im Labor eine davon aus und beschreibe, was dann fehlt.",
+        "Wähle Schutzmaßnahmen, die genau diese zwei Quellen betreffen, und schreibe zu jeder einen Weil-Satz."
+      ],
+      "de-einfach": [
+        "Lies die vier Punkte. Welche hast du schon?",
+        "Nimm ein Beispiel aus dem Labor. Schreibe die zwei Quellen dazu. Was fehlt, wenn eine aus ist?",
+        "Wähle Schutz, der zu den zwei Quellen passt. Schreibe einen Weil-Satz."
+      ]
+    }
+  }
+}

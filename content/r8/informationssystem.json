@@ -1,0 +1,235 @@
+{
+  "id": "D1",
+  "version": 2,
+  "title": "Was steckt in einem Informationssystem?",
+  "competencies": [
+    "R8-1-K1"
+  ],
+  "topics": [
+    "R8-1-I1"
+  ],
+  "duration": "45–60 Minuten",
+  "badge": {
+    "de": "Suchprofi",
+    "de-einfach": "Suchprofi"
+  },
+  "milestones": [
+    {
+      "id": "trials",
+      "section": "practice",
+      "xp": 20,
+      "de": "Sport mit 5, 10 und 15 Minuten erproben",
+      "de-einfach": "Drei Suchen mit Sport ausprobieren"
+    },
+    {
+      "id": "mapping",
+      "section": "practice",
+      "xp": 30,
+      "de": "Alle Systembausteine richtig zuordnen",
+      "de-einfach": "Alle Teile richtig zuordnen"
+    },
+    {
+      "id": "product",
+      "section": "check",
+      "xp": 30,
+      "de": "Suchanleitung mit allen Kriterien prüfen",
+      "de-einfach": "Anleitung schreiben und prüfen"
+    },
+    {
+      "id": "quiz",
+      "section": "check",
+      "xp": 20,
+      "de": "Wissenscheck lösen",
+      "de-einfach": "Wissenscheck lösen"
+    }
+  ],
+  "catalog": [
+    {
+      "title": "3-gegen-3 auf dem Bolzplatz",
+      "topic": "Sport",
+      "minutes": 15
+    },
+    {
+      "title": "Korbwürfe mit Challenge",
+      "topic": "Sport",
+      "minutes": 10
+    },
+    {
+      "title": "Beat am Tablet bauen",
+      "topic": "Musik",
+      "minutes": 10
+    },
+    {
+      "title": "Sticker gestalten",
+      "topic": "Kreativ",
+      "minutes": 5
+    },
+    {
+      "title": "Song aus Geräuschen mischen",
+      "topic": "Musik",
+      "minutes": 15
+    }
+  ],
+  "language": {
+    "de": {
+      "intro": "Mika und Sam haben vor der Busfahrt zehn Minuten Zeit. Auf der digitalen Angebotstafel des Jugendtreffs suchen sie etwas, das noch reinpasst. Du erprobst die Suche und schreibst eine Erklärung, die anderen beim Finden hilft.",
+      "discover": "Mika schreibt Sam im Chat: „Was schaffen wir noch vor dem Bus?“ Der Chat übermittelt die Frage. Die digitale Angebotstafel kann Einträge nach Kriterien suchen. Sagt euch zu zweit oder laut selbst voraus, welche Angaben ihr braucht und warum.",
+      "understand": [
+        "Eingabe – Mika wählt einen Angebotsbereich und die verfügbare Zeit.",
+        "Datenbestand – Gespeichert sind die Angebote mit Titel, Bereich und Dauer.",
+        "Suche – Das System prüft für jeden Eintrag, ob Bereich und Höchstdauer gleichzeitig passen.",
+        "Ausgabe – Die Tafel zeigt passende Angebote oder meldet, dass sie keinen Treffer gefunden hat."
+      ],
+      "try": "Sage die Treffer für Sport bei 5, 10 und 15 Minuten voraus. Prüfe deine Vermutung. Notiere je Versuch die Eingabe, Anzahl und Titel der Treffer. Halte den Bereich bei allen drei Versuchen gleich und erkläre anschließend, was die Zeitgrenze bewirkt.",
+      "practice": "Welcher Teil des Systems passt zu jedem Satz?",
+      "observations": [
+        "Mika wählt Sport und höchstens zehn Minuten.",
+        "Die Tafel speichert Titel, Bereich und Dauer.",
+        "Das System prüft Bereich und Dauer.",
+        "Auf dem Bildschirm steht „Korbwürfe mit Challenge“."
+      ],
+      "apply": "Übertrage dein Modell auf eine Fahrplanauskunft. Gesucht ist ein Bus von der Schule zum Jugendtreff, der ab 16 Uhr fährt. Beschreibe in vier eigenen Schritten, welche Angaben du eingibst, welche Fahrplandaten gespeichert sein müssen, was die Suche prüft und welche Ausgabe du bei Treffer oder bei keiner passenden Fahrt erwartest.",
+      "check": "Die Angebotstafel zeigt für Sport und höchstens fünf Minuten keinen Treffer. Was kannst du aus der Meldung schließen?",
+      "options": [
+        "Die Tafel hat keine Angebote gespeichert.",
+        "Die Suche kann nur Titel anzeigen.",
+        "Kein gespeichertes Sportangebot passt zur Zeitgrenze."
+      ],
+      "summary": "Die Eingabe sagt, was du suchst. Der Datenbestand enthält die Angebote. Die Suche vergleicht beides. Die Ausgabe zeigt, was passt.",
+      "levels": {
+        "basis": "Nutze diese Satzanfänge: „Ich wähle …“, „Gespeichert ist …“, „Das System prüft …“, „Es zeigt …“.",
+        "standard": "Erkläre mit deinen Versuchen, weshalb ein Angebot bei zehn Minuten angezeigt wird und bei fünf Minuten fehlt.",
+        "profi": "Starte mit Sport und fünf Minuten. Erzeuge auf zwei verschiedenen Wegen genau einen Treffer. Ändere pro Versuch nur ein Kriterium. Begründe beide Ergebnisse."
+      },
+      "goal": "Ich kann anhand einer selbst erprobten Suche erklären, wie Eingabe, gespeicherte Daten, Suche und Ausgabe zusammenwirken.",
+      "product": "Schreibe für eine neue Person im Jugendtreff eine kurze Anleitung. Verwende einen eigenen Suchversuch mit Treffer und einen ohne Treffer. Stelle in vier Schritten dar, wie die Tafel arbeitet, und erkläre, warum die beiden Ausgaben verschieden sind.",
+      "criteria": [
+        "Ich nenne für beide Versuche Bereich und Höchstdauer.",
+        "Ich nenne zwei Merkmale, die im Datenbestand stehen.",
+        "Ich erkläre, dass die Suche beide Angaben prüft.",
+        "Ich beschreibe den Treffer und erkläre die Meldung ohne Treffer."
+      ]
+    },
+    "de-einfach": {
+      "intro": "Mika und Sam warten auf den Bus. Sie suchen etwas, das sie vorher machen können. Hilf ihnen und erkläre, wie die Suche funktioniert.",
+      "discover": "Mika schickt Sam eine Nachricht: „Was können wir noch machen?“ Was ist anders, wenn Mika stattdessen in der Angebotstafel sucht? Sag vorher, welche Wahl zur Trefferliste führen könnte.",
+      "understand": [
+        "Eingabe – Du wählst einen Bereich und eine Zeit.",
+        "Datenbestand – Die Tafel speichert Titel, Bereich und Dauer der Angebote.",
+        "Suche – Das System prüft, welche Angebote zu beiden Angaben passen.",
+        "Ausgabe – Du siehst passende Angebote oder eine Meldung ohne Treffer."
+      ],
+      "try": "Wähle Sport und zehn Minuten. Notiere auf Papier, welchen Treffer du siehst. Wähle dann fünf, danach fünfzehn Minuten. Lass den Bereich gleich. Was ändert sich?",
+      "practice": "Welcher Teil des Systems passt zu jedem Satz?",
+      "observations": [
+        "Mika wählt Sport und höchstens zehn Minuten.",
+        "Die Tafel speichert Titel, Bereich und Dauer.",
+        "Das System prüft Bereich und Dauer.",
+        "Auf dem Bildschirm steht „Korbwürfe mit Challenge“."
+      ],
+      "apply": "Jetzt geht es um den Bus. Du willst von der Schule zum Jugendtreff. Erkläre in vier Schritten, wie die Fahrplan-Suche arbeitet. Nutze erfundene Angaben.",
+      "check": "Du wählst Sport und höchstens fünf Minuten. Warum siehst du kein Angebot?",
+      "options": [
+        "Die Tafel hat keine Angebote gespeichert.",
+        "Die Suche kann nur Titel anzeigen.",
+        "Kein gespeichertes Sportangebot passt zur Zeitgrenze."
+      ],
+      "summary": "Die Eingabe sagt, was du suchst. Der Datenbestand enthält die Angebote. Die Suche vergleicht beides. Die Ausgabe zeigt, was passt.",
+      "levels": {
+        "basis": "Nutze diese Satzanfänge: „Ich wähle …“, „Gespeichert ist …“, „Das System prüft …“, „Es zeigt …“.",
+        "standard": "Erkläre mit deinen Versuchen, weshalb ein Angebot bei zehn Minuten angezeigt wird und bei fünf Minuten fehlt.",
+        "profi": "Starte mit Sport und fünf Minuten. Erzeuge auf zwei verschiedenen Wegen genau einen Treffer. Ändere pro Versuch nur ein Kriterium. Begründe beide Ergebnisse."
+      },
+      "goal": "Ich kann an einer Suche zeigen, was ich eingebe, was gespeichert ist, was das System prüft und was es anzeigt.",
+      "product": "Schreibe eine kurze Anleitung für eine Person, die die Angebotstafel noch nicht kennt. Nutze einen Treffer und einen Versuch ohne Treffer. Erkläre beide.",
+      "criteria": [
+        "Ich nenne für beide Versuche Bereich und Höchstdauer.",
+        "Ich nenne zwei Merkmale, die im Datenbestand stehen.",
+        "Ich erkläre, dass die Suche beide Angaben prüft.",
+        "Ich beschreibe den Treffer und erkläre die Meldung ohne Treffer."
+      ]
+    }
+  },
+  "modelParts": [
+    "Eingabe",
+    "Datenbestand",
+    "Suche",
+    "Ausgabe"
+  ],
+  "observationOrder": [
+    1,
+    3,
+    0,
+    2
+  ],
+  "correctAnswer": 2,
+  "hints": {
+    "versuche": {
+      "de": [
+        "Ziel: Drei Suchen mit Sport, jeweils mit einer anderen Höchstdauer. Was stellst du zuerst ein?",
+        "Ändere bei jedem Versuch nur die Höchstdauer. So siehst du, was genau die Zeitgrenze bewirkt.",
+        "Notiere nach jedem Versuch: Eingabe, Anzahl der Treffer, Titel. Vergleiche dann die Dauer der Treffer mit deiner Zeitgrenze."
+      ],
+      "de-einfach": [
+        "Mache drei Suchen mit Sport. Jedes Mal mit einer anderen Zeit. Was stellst du zuerst ein?",
+        "Ändere jedes Mal nur die Zeit. Dann siehst du, was die Zeit macht.",
+        "Schreibe auf: Was hast du gewählt? Wie viele Treffer? Vergleiche die Minuten der Treffer mit deiner Zeit."
+      ]
+    },
+    "zuordnung": {
+      "de": [
+        "Lies jeden Satz und frage: Macht hier ein Mensch etwas, ist etwas gespeichert, wird etwas geprüft oder wird etwas angezeigt?",
+        "Eingabe kommt von Mika. Der Datenbestand ist das, was die Tafel schon vorher weiß. Die Suche vergleicht. Die Ausgabe sieht man auf dem Bildschirm.",
+        "Suche in jedem Satz das Tätigkeitswort: wählt, speichert, prüft oder steht auf dem Bildschirm. Ordne jedes Wort einem Baustein unter Verstehen zu."
+      ],
+      "de-einfach": [
+        "Frage bei jedem Satz: Macht Mika etwas? Ist etwas gespeichert? Wird etwas geprüft? Sieht man etwas?",
+        "Eingabe: Mika wählt. Datenbestand: Die Tafel weiß es schon. Suche: Das System vergleicht. Ausgabe: Man sieht es.",
+        "Suche das Tuwort im Satz: wählt, speichert, prüft oder steht da. Lies unter Verstehen nach."
+      ]
+    },
+    "transfer": {
+      "de": [
+        "Ziel: Du beschreibst die Fahrplanauskunft mit denselben vier Bausteinen wie die Angebotstafel. Welche sind das?",
+        "Stelle dir zu jedem Baustein eine Frage: Was gebe ich ein? Was muss gespeichert sein? Was vergleicht die Suche? Was sehe ich am Ende?",
+        "Ähnliches Beispiel aus der Schulbücherei: Ich gebe ein Stichwort ein. Gespeichert sind Titel und Standorte der Bücher. Die Suche vergleicht das Stichwort mit den Titeln. Angezeigt werden passende Bücher oder kein Treffer. Übertrage diese vier Sätze auf die Busverbindung und erkläre, was bei keiner passenden Fahrt angezeigt wird."
+      ],
+      "de-einfach": [
+        "Du beschreibst die Bus-Suche mit den vier Bausteinen. Welche sind das?",
+        "Frage: Was gebe ich ein? Was ist gespeichert? Was vergleicht die Suche? Was sehe ich?",
+        "Beispiel Bücherei: Ich gebe ein Wort ein. Gespeichert sind die Bücher. Die Suche vergleicht das Wort mit den Titeln. Ich sehe passende Bücher oder keinen Treffer. Mach das jetzt für den Bus."
+      ]
+    },
+    "produkt": {
+      "de": [
+        "Gehe die vier Kriterien einzeln durch. Welches erfüllt deine Anleitung schon?",
+        "Nimm deine Notizen aus den Suchversuchen. Ein Versuch mit Treffer und einer ohne Treffer liefern dir die Beispiele.",
+        "Für die Meldung ohne Treffer: Erkläre, ob die Tafel leer ist oder ob nur kein Eintrag zu beiden Angaben passt."
+      ],
+      "de-einfach": [
+        "Lies die vier Punkte. Welche hast du schon?",
+        "Nimm deine Notizen von den Suchen. Einmal mit Treffer, einmal ohne.",
+        "Erkläre die Meldung ohne Treffer: Ist die Tafel leer? Oder passt nur nichts?"
+      ]
+    }
+  },
+  "bonus": [
+    {
+      "id": "einzeltreffer",
+      "section": "practice",
+      "reward": "detektiv",
+      "title": {
+        "de": "Vier Einstellungen mit genau einem Treffer",
+        "de-einfach": "Vier Suchen mit genau einem Treffer"
+      },
+      "rewardLabel": {
+        "de": "Detektivmütze",
+        "de-einfach": "Detektivmütze"
+      },
+      "task": {
+        "de": "Finde vier verschiedene Einstellungen aus Bereich und Höchstdauer, bei denen die Angebotstafel genau einen Treffer zeigt. Überlege vorher, welche Einträge dafür in Frage kommen.",
+        "de-einfach": "Finde vier verschiedene Suchen mit genau einem Treffer. Ändere Bereich und Zeit."
+      }
+    }
+  ]
+}

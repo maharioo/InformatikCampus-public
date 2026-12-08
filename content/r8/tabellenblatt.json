@@ -1,0 +1,305 @@
+{
+  "id": "T1",
+  "version": 1,
+  "title": "Das Pixel-Rätsel vom Jugendtreff",
+  "competencies": [
+    "R8-2-K1"
+  ],
+  "topics": [
+    "R8-2-I1"
+  ],
+  "prerequisites": [],
+  "duration": "45–60 Minuten",
+  "badge": {
+    "de": "Zellprofi",
+    "de-einfach": "Zellprofi"
+  },
+  "milestones": [
+    {
+      "id": "vermutung",
+      "section": "discover",
+      "xp": 10,
+      "de": "Bild vorhersagen",
+      "de-einfach": "Bild raten"
+    },
+    {
+      "id": "adressen",
+      "section": "practice",
+      "xp": 15,
+      "de": "Zellen und Bereiche finden",
+      "de-einfach": "Zellen finden"
+    },
+    {
+      "id": "pixelbild",
+      "section": "practice",
+      "xp": 25,
+      "de": "Pixel-Botschaft entschlüsseln",
+      "de-einfach": "Pixel-Bild färben"
+    },
+    {
+      "id": "spielplan",
+      "section": "practice",
+      "xp": 20,
+      "de": "Spielplan eintragen und ausfüllen",
+      "de-einfach": "Spielplan ausfüllen"
+    },
+    {
+      "id": "produkt",
+      "section": "check",
+      "xp": 20,
+      "de": "Eigenes Pixel-Rätsel mit passender Liste",
+      "de-einfach": "Eigenes Pixel-Rätsel"
+    },
+    {
+      "id": "quiz",
+      "section": "check",
+      "xp": 10,
+      "de": "Wissenscheck lösen",
+      "de-einfach": "Wissenscheck lösen"
+    }
+  ],
+  "bonus": [
+    {
+      "id": "bereich",
+      "section": "practice",
+      "reward": "barett",
+      "title": {
+        "de": "Wie groß ist der Bereich?",
+        "de-einfach": "Wie groß ist der Bereich?"
+      },
+      "rewardLabel": {
+        "de": "Malermütze",
+        "de-einfach": "Malermütze"
+      },
+      "task": {
+        "de": "Ohne zu zählen: Wie viele Zellen umfasst der Bereich B2:I7? Überlege, wie viele Spalten und wie viele Zeilen er hat.",
+        "de-einfach": "Wie viele Zellen hat der Bereich B2:I7? Wie viele Spalten? Wie viele Zeilen?"
+      }
+    }
+  ],
+  "bonusAnswer": 48,
+  "picture": {
+    "rows": [
+      "..........",
+      ".gggggggg.",
+      "ggbggggrgg",
+      "gbbbggrgrg",
+      "ggbggggrgg",
+      "gggg..gggg",
+      "ggg....ggg",
+      ".g......g."
+    ],
+    "colors": {
+      "g": "Grau",
+      "b": "Blau",
+      "r": "Rot"
+    },
+    "guessOptions": [
+      "Ein Fußball",
+      "Ein Spiele-Controller",
+      "Eine Rakete"
+    ],
+    "guessAnswer": 1
+  },
+  "palette": [
+    {
+      "name": "Grau",
+      "color": "#5b6577"
+    },
+    {
+      "name": "Blau",
+      "color": "#3d7bd9"
+    },
+    {
+      "name": "Rot",
+      "color": "#e0453a"
+    },
+    {
+      "name": "Gelb",
+      "color": "#f2b233"
+    },
+    {
+      "name": "Grün",
+      "color": "#2e9e78"
+    }
+  ],
+  "targets": [
+    "C4",
+    "H2",
+    "A7",
+    "B2:D3"
+  ],
+  "schedule": {
+    "days": [
+      "Montag",
+      "Dienstag",
+      "Mittwoch",
+      "Donnerstag",
+      "Freitag"
+    ],
+    "counts": [
+      4,
+      6,
+      3,
+      5,
+      2
+    ],
+    "typo": {
+      "cell": "B4",
+      "value": 33
+    }
+  },
+  "correctAnswer": 0,
+  "language": {
+    "de": {
+      "intro": "Mia vom Jugendtreff verschickt die Einladung zum Spieleabend als Pixel-Rätsel in einer Tabelle. Nur wer die Zellen nach Mias Adressliste richtig färbt, sieht das Bild und erfährt, wann es losgeht. Danach trägst du den Spielplan ein und baust ein eigenes Rätsel.",
+      "goal": "Ich kann in einem Tabellenblatt Zellen und Bereiche über ihre Adresse finden, Werte eingeben und ändern und Reihen mit dem Ausfüllkästchen ergänzen.",
+      "discover": "Mia schreibt: „Färbe in der Tabelle Grau: B2:I2, … Rot: H3 … Dann siehst du, was am Freitag passiert.“ Eine Zelladresse besteht aus dem Buchstaben der Spalte und der Nummer der Zeile. B2 ist also Spalte B, Zeile 2.",
+      "estimate": "Deine Vermutung: Was zeigt das Bild?",
+      "understand": [
+        "Ein Tabellenblatt ist in Spalten und Zeilen eingeteilt. Spalten haben Buchstaben, Zeilen haben Nummern. Wo sich eine Spalte und eine Zeile kreuzen, liegt eine Zelle.",
+        "Die Adresse einer Zelle nennt zuerst die Spalte, dann die Zeile, zum Beispiel C4. Das Namenfeld oben links zeigt die Adresse der gewählten Zelle.",
+        "Ein Bereich umfasst alle Zellen zwischen zwei Ecken. B2:D3 bedeutet: von B2 bis D3, also sechs Zellen. Du markierst einen Bereich, indem du am runden Griff ziehst oder mit dem Stift über die Zellen fährst.",
+        "In die Bearbeitungsleiste tippst du Texte und Zahlen. Mit ✓ übernimmst du die Eingabe. Das kleine Quadrat unten rechts an der Markierung ist das Ausfüllkästchen: Ziehst du es, setzt die Tabelle Reihen wie Montag, Dienstag fort."
+      ],
+      "targetTask": "Finde die Zellen in dieser Reihenfolge. Tippe jede Zelle an. Den Bereich markierst du, indem du am runden Griff unten links ziehst.",
+      "pictureTask": "Färbe die Zellen nach Mias Liste. Markiere eine Zelle oder einen ganzen Bereich und tippe dann auf die Farbe. Mit ⌫ nimmst du eine Farbe wieder weg.",
+      "scheduleTask": "Mia braucht für den Spieleabend einen Plan der Anmeldungen. In A2 steht schon Montag. Ziehe das Ausfüllkästchen von A2 bis A6. Trage dann die Anmeldungen aus Mias Nachricht in Spalte B ein und korrigiere den Tippfehler.",
+      "message": "Mias Nachricht: Mo 4, Di 6, Mi 3, Do 5, Fr 2 Anmeldungen.",
+      "apply": "Zeilen und Spalten gibt es nicht nur in Tabellen. Erkläre an einem Kinosaal oder einem Stundenplan, wie man mit einer Spalte und einer Zeile genau einen Platz angibt, und vergleiche das mit einer Zelladresse.",
+      "product": "Male in das leere Blatt ein eigenes Pixelbild aus mindestens 12 Zellen. Schreibe darunter die Adressliste, nach der jemand dein Bild nachmalen kann. Verwende mindestens einen Bereich mit Doppelpunkt. Die Tabelle prüft, ob deine Liste genau zu deinem Bild passt.",
+      "criteria": [
+        "Mein Bild besteht aus mindestens 12 Zellen.",
+        "Meine Liste passt genau zu meinem Bild.",
+        "Ich verwende mindestens einen Bereich mit Doppelpunkt.",
+        "Ich habe die Liste mit einer Mitschülerin oder einem Mitschüler ausprobiert oder mir vorgestellt, wie jemand sie liest."
+      ],
+      "check": "Welche Adresse hat die Zelle in Spalte D und Zeile 7?",
+      "options": [
+        "D7",
+        "7D",
+        "G4"
+      ],
+      "summary": "Eine Zelle liegt dort, wo sich eine Spalte und eine Zeile kreuzen. Ihre Adresse nennt zuerst die Spalte, dann die Zeile. Ein Bereich wie B2:D3 umfasst alle Zellen zwischen zwei Ecken. Werte gibst du über die Bearbeitungsleiste ein, Reihen ergänzt das Ausfüllkästchen.",
+      "levels": {
+        "basis": "Lies eine Adresse so: zuerst den Buchstaben der Spalte oben, dann die Zahl der Zeile links. Bei einem Bereich wie B2:D2 färbst du alle Zellen von B2 bis D2.",
+        "standard": "Markiere ganze Bereiche auf einmal statt jeder Zelle einzeln und prüfe nach jeder Zeile des Bildes.",
+        "profi": "Schreibe in deinem eigenen Rätsel eine möglichst kurze Adressliste mit Bereichen. Wie viele Angaben brauchst du mindestens?"
+      },
+      "feedback": {
+        "pictureOk": "Entschlüsselt! Es ist ein Controller: Spieleabend im Jugendtreff, Freitag 18 Uhr.",
+        "pictureWrong": "{count} Zellen stimmen noch nicht. Prüfe Zeile für Zeile.",
+        "listOk": "Deine Liste passt genau zu deinem Bild.",
+        "listMissing": "Im Bild, aber nicht in der Liste: {cells}",
+        "listExtra": "In der Liste, aber nicht im Bild: {cells}",
+        "listUnknown": "Diese Angaben verstehe ich nicht: {cells}"
+      }
+    },
+    "de-einfach": {
+      "intro": "Mia vom Jugendtreff lädt zum Spieleabend ein. Die Einladung ist ein Pixel-Rätsel in einer Tabelle. Färbe die richtigen Zellen. Dann siehst du das Bild und weißt, wann es losgeht. Danach machst du einen Spielplan und ein eigenes Rätsel.",
+      "goal": "Ich kann Zellen über ihre Adresse finden. Ich kann Zahlen eingeben und ändern. Ich kann mit dem Ausfüllkästchen Reihen ergänzen.",
+      "discover": "Mia schreibt: „Färbe Grau: B2:I2, … Rot: H3 … Dann siehst du, was am Freitag passiert.“ Eine Adresse hat einen Buchstaben für die Spalte und eine Zahl für die Zeile. B2 heißt: Spalte B, Zeile 2.",
+      "estimate": "Was denkst du: Was zeigt das Bild?",
+      "understand": [
+        "Eine Tabelle hat Spalten und Zeilen. Spalten haben Buchstaben. Zeilen haben Zahlen. Wo sie sich kreuzen, ist eine Zelle.",
+        "Die Adresse nennt zuerst die Spalte, dann die Zeile. Zum Beispiel C4. Oben links im Namenfeld steht die Adresse der Zelle, die du gewählt hast.",
+        "Ein Bereich sind alle Zellen zwischen zwei Ecken. B2:D3 heißt: von B2 bis D3. Das sind sechs Zellen. Ziehe am runden Griff, um einen Bereich zu markieren.",
+        "Oben in die Leiste tippst du Wörter und Zahlen. Mit ✓ übernimmst du sie. Das kleine Quadrat unten rechts heißt Ausfüllkästchen. Ziehst du es, kommt nach Montag Dienstag."
+      ],
+      "targetTask": "Finde die Zellen der Reihe nach. Tippe jede Zelle an. Für den Bereich ziehst du am runden Griff unten links.",
+      "pictureTask": "Färbe die Zellen nach Mias Liste. Markiere eine Zelle oder einen Bereich. Tippe dann auf die Farbe. Mit ⌫ machst du die Farbe weg.",
+      "scheduleTask": "Mia braucht einen Plan. In A2 steht Montag. Ziehe das Ausfüllkästchen von A2 bis A6. Trage die Zahlen aus Mias Nachricht in Spalte B ein. Verbessere den Tippfehler.",
+      "message": "Mias Nachricht: Mo 4, Di 6, Mi 3, Do 5, Fr 2 Anmeldungen.",
+      "apply": "Auch im Kino gibt es Reihen und Plätze. Erkläre: Wie findet man mit Reihe und Platz genau einen Sitz? Was ist gleich wie bei einer Zelladresse?",
+      "product": "Male ein eigenes Pixel-Bild mit mindestens 12 Zellen. Schreibe die Adressliste darunter. Nimm mindestens einen Bereich mit Doppelpunkt. Die Tabelle prüft, ob die Liste zum Bild passt.",
+      "criteria": [
+        "Mein Bild hat mindestens 12 Zellen.",
+        "Meine Liste passt genau zum Bild.",
+        "Ich nutze mindestens einen Bereich mit Doppelpunkt.",
+        "Jemand anderes hat meine Liste ausprobiert, oder ich habe mir das vorgestellt."
+      ],
+      "check": "Welche Adresse hat die Zelle in Spalte D und Zeile 7?",
+      "options": [
+        "D7",
+        "7D",
+        "G4"
+      ],
+      "summary": "Eine Zelle liegt, wo sich Spalte und Zeile kreuzen. Die Adresse nennt zuerst die Spalte, dann die Zeile. B2:D3 sind alle Zellen zwischen zwei Ecken. Werte tippst du oben in die Leiste. Das Ausfüllkästchen setzt Reihen fort.",
+      "levels": {
+        "basis": "So liest du eine Adresse: zuerst den Buchstaben oben, dann die Zahl links. Bei B2:D2 färbst du alle Zellen von B2 bis D2.",
+        "standard": "Markiere ganze Bereiche auf einmal. Prüfe nach jeder Zeile.",
+        "profi": "Mach deine eigene Liste so kurz wie möglich. Wie viele Angaben brauchst du?"
+      },
+      "feedback": {
+        "pictureOk": "Geschafft! Es ist ein Controller: Spieleabend im Jugendtreff, Freitag 18 Uhr.",
+        "pictureWrong": "{count} Zellen stimmen noch nicht. Prüfe Zeile für Zeile.",
+        "listOk": "Deine Liste passt genau zu deinem Bild.",
+        "listMissing": "Im Bild, aber nicht in der Liste: {cells}",
+        "listExtra": "In der Liste, aber nicht im Bild: {cells}",
+        "listUnknown": "Das verstehe ich nicht: {cells}"
+      }
+    }
+  },
+  "hints": {
+    "adressen": {
+      "de": [
+        "Lies die Adresse in zwei Teilen: Buchstabe und Zahl. Wo stehen die Buchstaben, wo die Zahlen?",
+        "Suche zuerst die Spalte oben in der grauen Leiste, fahre dann mit dem Finger nach unten bis zur Zeilennummer links.",
+        "Für den Bereich B2:D3 tippe zuerst B2 an und ziehe dann den runden Griff, bis das Namenfeld B2:D3 zeigt."
+      ],
+      "de-einfach": [
+        "Die Adresse hat zwei Teile: Buchstabe und Zahl. Wo stehen die Buchstaben? Wo die Zahlen?",
+        "Suche oben den Buchstaben. Gehe nach unten bis zur Zahl links.",
+        "Tippe B2 an. Ziehe am runden Griff, bis oben B2:D3 steht."
+      ]
+    },
+    "pixelbild": {
+      "de": [
+        "Arbeite Zeile für Zeile: zuerst alle Angaben mit Zeile 2, dann Zeile 3 und so weiter.",
+        "Ein Bereich wie A3:B3 färbt alle Zellen von A3 bis B3. Markiere ihn auf einmal und tippe dann die Farbe an.",
+        "Vergleiche eine Zeile, die nicht stimmt, Zelle für Zelle mit der Liste. Das Namenfeld zeigt dir, welche Zelle du gerade gewählt hast."
+      ],
+      "de-einfach": [
+        "Arbeite Zeile für Zeile. Erst alle Angaben mit 2, dann mit 3.",
+        "A3:B3 heißt: A3 und B3. Markiere beide und tippe die Farbe an.",
+        "Schau dir eine falsche Zeile genau an. Oben im Namenfeld siehst du, welche Zelle du gewählt hast."
+      ]
+    },
+    "spielplan": {
+      "de": [
+        "Ziel: In A2 bis A6 stehen die Tage, in B2 bis B6 die Anmeldungen. Was fehlt noch?",
+        "Tippe A2 an und ziehe das kleine Quadrat unten rechts bis A6. Für die Zahlen tippe eine Zelle an und schreibe in die Leiste.",
+        "Vergleiche Spalte B mit Mias Nachricht Zeile für Zeile. Eine Zahl wurde falsch eingetippt: Tippe die Zelle an und ändere sie."
+      ],
+      "de-einfach": [
+        "In A2 bis A6 stehen die Tage. In B2 bis B6 die Zahlen. Was fehlt?",
+        "Tippe A2 an. Ziehe das Quadrat unten rechts bis A6. Für Zahlen: Zelle antippen, oben eintippen.",
+        "Vergleiche Spalte B mit Mias Nachricht. Eine Zahl ist falsch. Ändere sie."
+      ]
+    },
+    "transfer": {
+      "de": [
+        "Ziel: Du vergleichst eine Platzangabe im Kino oder Stundenplan mit einer Zelladresse. Welche zwei Angaben braucht man jeweils?",
+        "Im Kino gibt es Reihen und Plätze, im Stundenplan Tage und Stunden. Was davon entspricht der Spalte, was der Zeile?",
+        "Ähnliches Beispiel: Beim Spiel „Schiffe versenken“ ruft man B5, und alle wissen, welches Feld gemeint ist. Übertrage das auf deinen Kinosaal oder Stundenplan."
+      ],
+      "de-einfach": [
+        "Du vergleichst Kino oder Stundenplan mit einer Zelle. Welche zwei Angaben braucht man?",
+        "Kino: Reihe und Platz. Stundenplan: Tag und Stunde. Was ist wie die Spalte? Was wie die Zeile?",
+        "Beispiel: Bei „Schiffe versenken“ ruft man B5. Alle wissen, welches Feld gemeint ist. Mach das für das Kino."
+      ]
+    },
+    "produkt": {
+      "de": [
+        "Male zuerst, schreibe danach. Die Tabelle zeigt dir an, welche Zellen in der Liste fehlen oder zu viel sind.",
+        "Schreibe die Liste Zeile für Zeile. Zellen, die nebeneinander liegen, fasst du zu einem Bereich mit Doppelpunkt zusammen.",
+        "Ähnliches Beispiel: Sind B4, C4 und D4 gefärbt, reicht die Angabe B4:D4."
+      ],
+      "de-einfach": [
+        "Erst malen, dann schreiben. Die Tabelle zeigt, was fehlt.",
+        "Schreibe Zeile für Zeile. Zellen nebeneinander werden ein Bereich mit Doppelpunkt.",
+        "Beispiel: B4, C4 und D4 sind gefärbt. Dann reicht B4:D4."
+      ]
+    }
+  }
+}

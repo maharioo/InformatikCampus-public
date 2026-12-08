@@ -1,0 +1,119 @@
+/*
+ * InformatikCampus Designsystem · Pixel-Ebene
+ * Wird zuletzt geladen. Legt Formen, Rahmen, Schatten und Displayschrift im Pixel-Stil fest.
+ * Regeln: keine Rundungen, kräftige Umrisse, harte versetzte Schatten, Bewegung in Stufen.
+ * Fließtext bleibt in der Systemschrift (Lesbarkeit), Pixelschrift nur für Überschriften, Zahlen und Labels.
+ */
+
+*, *::before, *::after { border-radius: 0 !important; }
+
+/* Schrift
+ * Pixelify Sans nur für feste Wörter ohne Ziffern in gemischter Schreibung: B/8, 5/S, €/@ und das große Z sind darin schwer unterscheidbar.
+ * Ziffern, Zelladressen, Codes, XP und frei formulierte Titel nutzen --font-label (Monospace, eindeutige Ziffern).
+ */
+.brand, .course-trigger-title, .course-toolbar h2, .course-missions h2, .course-preferences h2,
+.campus-level h1, #avatar-editor-title {
+  font-family: var(--font-display);
+  font-variant-ligatures: none;
+}
+h1, h2, h3, h4, .eyebrow, .callout-label, .chip, .xp-meter-label, .mission-xp, .level-medal, .course-duration, .hero-badge,
+.unit-card-text strong, .roster-code, .preview-bar strong, .xp-toast p, .symbol {
+  font-family: var(--font-label);
+}
+.brand, .course-trigger-title, .course-toolbar h2, .course-missions h2, .course-preferences h2,
+.campus-level h1, #avatar-editor-title { font-family: var(--font-display); }
+h1, .course-hero h1, .campus-level h1 { letter-spacing: 0; font-weight: 700; }
+h1 { font-size: clamp(1.9rem, 5vw, 3.2rem); }
+.course-hero h1 { font-size: clamp(1.7rem, 4.4vw, 2.8rem); line-height: 1.15; }
+.callout-label, .eyebrow { text-transform: uppercase; letter-spacing: .06em; }
+
+/* Flächen: Umriss und harter Schatten */
+header { border-bottom: var(--pixel) solid var(--outline); }
+.symbol { border: var(--pixel) solid var(--drop); box-shadow: var(--pixel-shadow-small); }
+.panel, .course-section, .unit-card, .avatar-editor {
+  border: var(--pixel) solid var(--outline);
+  box-shadow: var(--pixel-shadow);
+}
+.course-section { border-inline-start-width: 10px; border-inline-start-color: var(--kind); margin-bottom: var(--space-4); }
+.course-content { border-top: var(--pixel) dashed color-mix(in srgb, var(--outline) 40%, transparent); }
+
+/* Bedienelemente: Druckknöpfe, die beim Drücken einsinken */
+button, input, select, textarea, .course-content textarea, .trip select, .settings-fields select {
+  border: var(--pixel) solid var(--outline);
+}
+button { box-shadow: var(--pixel-shadow-small); transition: transform var(--motion), box-shadow var(--motion); }
+button:not(:disabled):active, button[aria-pressed=true]:not(.unit-card) { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--drop); }
+button:disabled { box-shadow: none; border-style: dashed; }
+.course-trigger, .course-toggle, .avatar-option, .xp-toast p { box-shadow: none; }
+.course-trigger { border: 0; }
+.course-toggle { border-color: transparent; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.course-toggle:active { transform: none; }
+.unit-card[aria-pressed=true] { box-shadow: 0 0 0 var(--pixel) var(--accent), var(--pixel-shadow); }
+input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible { outline: var(--pixel) solid var(--focus); outline-offset: 2px; }
+.trip-option input { box-shadow: none; }
+
+/* Kopfbereich mit Pixelraster und Stufenkante */
+.course-hero {
+  position: relative;
+  border: var(--pixel) solid var(--drop);
+  box-shadow: var(--pixel-shadow);
+  background:
+    linear-gradient(rgb(255 255 255 / .06) 2px, transparent 2px) 0 0 / 16px 16px,
+    linear-gradient(90deg, rgb(255 255 255 / .06) 2px, transparent 2px) 0 0 / 16px 16px,
+    var(--hero);
+  overflow: hidden;
+}
+.course-hero::after {
+  content: ""; position: absolute; inset-inline-end: 0; inset-block-end: 0; width: 160px; height: 48px; pointer-events: none;
+  background:
+    linear-gradient(var(--xp-fill), var(--xp-fill)) 0 32px / 16px 16px no-repeat,
+    linear-gradient(var(--kind-practice), var(--kind-practice)) 16px 16px / 16px 32px no-repeat,
+    linear-gradient(var(--kind-apply), var(--kind-apply)) 48px 0 / 16px 48px no-repeat,
+    linear-gradient(var(--kind-understand), var(--kind-understand)) 80px 16px / 16px 32px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) 112px 32px / 32px 16px no-repeat;
+  opacity: .55;
+}
+.hero-unit-icon { border: 2px solid rgb(255 255 255 / .35); }
+
+/* Abschnitts-, Einheits- und Statuskacheln */
+.kind-icon, .unit-card-icon { border: var(--pixel) solid currentColor; }
+.course-section.is-complete .kind-icon { border-color: var(--kind); }
+.chip { border: 2px solid currentColor; }
+.mission-state { border: 2px solid currentColor; }
+.callout { border-width: var(--pixel); border-inline-start-width: 10px; }
+
+/* XP-Leiste aus Blöcken */
+.xp-bar { height: 18px; border: var(--pixel) solid var(--outline); background: var(--xp-track); }
+.xp-bar::-webkit-progress-bar { background: var(--xp-track); }
+.xp-bar::-webkit-progress-value { background: repeating-linear-gradient(90deg, var(--xp-fill) 0 10px, transparent 10px 12px); }
+.xp-bar::-moz-progress-bar { background: repeating-linear-gradient(90deg, var(--xp-fill) 0 10px, transparent 10px 12px); }
+.course-hero .xp-bar { border-color: rgb(255 255 255 / .6); background: rgb(255 255 255 / .12); }
+.course-hero .xp-bar::-webkit-progress-bar { background: rgb(255 255 255 / .12); }
+.unit-card .xp-bar { height: 14px; }
+
+/* Stufe, Abzeichen, Avatar */
+.level-medal { border: var(--pixel) solid var(--drop); box-shadow: 3px 3px 0 var(--drop); color: #3b2600; }
+.campus-avatar .avatar, .avatar-stage .avatar { border: var(--pixel) solid var(--drop); box-shadow: var(--pixel-shadow); }
+.campus-avatar .level-medal { inset-block-end: -10px; inset-inline-end: -12px; }
+.badge-shelf li { border-width: 2px; }
+.avatar-option .avatar { border: 2px solid var(--drop); }
+.avatar-option:has(input:checked) { box-shadow: 0 0 0 var(--pixel) var(--accent); }
+.avatar-tabs button[aria-selected=true] { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--drop); }
+.avatar, .icon { image-rendering: pixelated; }
+
+/* Abschluss und Meldungen */
+.course-finish { border: var(--pixel) solid var(--drop); box-shadow: var(--pixel-shadow); }
+.xp-toast p { border: var(--pixel) solid var(--drop); box-shadow: var(--pixel-shadow-small); }
+.course-feedback:not(:empty), .trip-decision:not(:empty) { border: 2px solid currentColor; }
+
+/* Tabellenlabor wie ein Raster */
+.trip-scroll { border: var(--pixel) solid var(--outline); }
+.trip td input { font-family: var(--font-code); }
+
+/* Seitenleiste: Platz für Umriss und Schatten, Inhalte dürfen schrumpfen */
+.course-layout { grid-template-columns: minmax(220px, 260px) minmax(0, 1fr); gap: 28px; }
+.course-aside, .course-aside > * { min-width: 0; }
+/* Tablets im Hochformat: Seitenleiste über die Abschnitte, damit die Tabelle die volle Breite bekommt */
+@media (max-width: 1000px) { .course-layout { grid-template-columns: minmax(0, 1fr); } .course-aside { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); align-items: start; } }
+.xp-bar::-webkit-progress-bar, .xp-bar::-webkit-progress-value { border-radius: 0 !important; }
+.xp-bar::-moz-progress-bar { border-radius: 0 !important; }

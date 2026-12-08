@@ -1,0 +1,439 @@
+{
+  "id": "D3",
+  "version": 1,
+  "title": "Was verrät Noa beim Anmelden?",
+  "competencies": [
+    "R8-1-K3"
+  ],
+  "topics": [
+    "R8-1-I2"
+  ],
+  "prerequisites": [
+    "D1"
+  ],
+  "duration": "60–90 Minuten, auch in zwei Teilstunden",
+  "badge": {
+    "de": "Datenschild",
+    "de-einfach": "Datenschild"
+  },
+  "milestones": [
+    {
+      "id": "vermutung",
+      "section": "discover",
+      "xp": 10,
+      "de": "Nötige Angaben vorhersagen",
+      "de-einfach": "Nötige Angaben schätzen"
+    },
+    {
+      "id": "sparsam",
+      "section": "practice",
+      "xp": 15,
+      "de": "Nur nötige Daten angeben",
+      "de-einfach": "Nur nötige Daten angeben"
+    },
+    {
+      "id": "cookies",
+      "section": "practice",
+      "xp": 15,
+      "de": "Cookie-Auswahl bewusst treffen",
+      "de-einfach": "Cookies bewusst wählen"
+    },
+    {
+      "id": "erklaerung",
+      "section": "practice",
+      "xp": 20,
+      "de": "Datenschutzerklärung markieren",
+      "de-einfach": "Datenschutzerklärung markieren"
+    },
+    {
+      "id": "adresse",
+      "section": "apply",
+      "xp": 15,
+      "de": "Adresszeilen sicher beurteilen",
+      "de-einfach": "Adressen prüfen"
+    },
+    {
+      "id": "produkt",
+      "section": "check",
+      "xp": 15,
+      "de": "Infoblatt mit allen Kriterien prüfen",
+      "de-einfach": "Infoblatt prüfen"
+    },
+    {
+      "id": "quiz",
+      "section": "check",
+      "xp": 10,
+      "de": "Wissenscheck lösen",
+      "de-einfach": "Wissenscheck lösen"
+    }
+  ],
+  "fields": [
+    {
+      "id": "name",
+      "label": "Spielername",
+      "value": "NoaKickt",
+      "required": true
+    },
+    {
+      "id": "mail",
+      "label": "E-Mail-Adresse",
+      "value": "noa@mail.example",
+      "required": true
+    },
+    {
+      "id": "birthday",
+      "label": "Geburtsdatum",
+      "value": "14.05.2012",
+      "required": false
+    },
+    {
+      "id": "phone",
+      "label": "Handynummer",
+      "value": "0151 0000000",
+      "required": false
+    },
+    {
+      "id": "town",
+      "label": "Wohnort",
+      "value": "Musterstadt",
+      "required": false
+    },
+    {
+      "id": "photo",
+      "label": "Profilfoto",
+      "value": "Foto vom Fußballplatz",
+      "required": false
+    }
+  ],
+  "cookies": [
+    {
+      "id": "notwendig",
+      "label": "Notwendig",
+      "required": true,
+      "recipient": null,
+      "de": "Speichert, dass du angemeldet bist und was im Anmeldeformular steht.",
+      "de-einfach": "Merkt sich, dass du angemeldet bist."
+    },
+    {
+      "id": "statistik",
+      "label": "Statistik",
+      "required": false,
+      "recipient": "zaehlmal",
+      "de": "Zählt, welche Seiten besucht werden und mit welchem Gerät.",
+      "de-einfach": "Zählt, welche Seiten du besuchst und mit welchem Gerät."
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing",
+      "required": false,
+      "recipient": "adnet",
+      "de": "Merkt sich deine Interessen für Werbung auf anderen Seiten.",
+      "de-einfach": "Merkt sich, was dich interessiert. Für Werbung auf anderen Seiten."
+    },
+    {
+      "id": "partner",
+      "label": "Partnerangebote",
+      "required": false,
+      "recipient": "partner",
+      "de": "Gibt deine E-Mail-Adresse an Partnerfirmen für Angebote weiter.",
+      "de-einfach": "Gibt deine E-Mail an andere Firmen weiter. Für Werbung."
+    }
+  ],
+  "recipients": [
+    {
+      "id": "zaehlmal",
+      "name": "ZählMal (Statistikdienst)",
+      "data": [
+        "besuchte Seiten",
+        "Geräteart"
+      ]
+    },
+    {
+      "id": "adnet",
+      "name": "AdNet (Werbenetzwerk)",
+      "data": [
+        "Interessen",
+        "besuchte Seiten"
+      ],
+      "withBirthday": "Alter"
+    },
+    {
+      "id": "partner",
+      "name": "Partnerfirmen",
+      "data": [
+        "E-Mail-Adresse"
+      ]
+    }
+  ],
+  "policy": [
+    {
+      "category": "zweck",
+      "de": "Wir speichern deinen Spielernamen und deine E-Mail-Adresse, um dich für Turniere anzumelden und dir Spielpläne zu schicken.",
+      "de-einfach": "Wir speichern deinen Spielernamen und deine E-Mail. Damit melden wir dich an und schicken dir die Spielpläne."
+    },
+    {
+      "category": "empfaenger",
+      "de": "Wenn du zustimmst, geben wir Informationen über deine Nutzung an unseren Werbepartner AdNet weiter.",
+      "de-einfach": "Wenn du Ja sagst, bekommt die Werbefirma AdNet Infos darüber, was du auf der Seite machst."
+    },
+    {
+      "category": "dauer",
+      "de": "Wir löschen dein Konto und deine Daten zwölf Monate nach deinem letzten Turnier.",
+      "de-einfach": "Zwölf Monate nach deinem letzten Turnier löschen wir dein Konto und deine Daten."
+    },
+    {
+      "category": "rechte",
+      "de": "Du kannst deine Einwilligung jederzeit in den Cookie-Einstellungen zurücknehmen.",
+      "de-einfach": "Du kannst dein Ja jederzeit zurücknehmen. Das geht in den Cookie-Einstellungen."
+    },
+    {
+      "category": "empfaenger",
+      "de": "Für Statistiken nutzen wir den Dienst ZählMal. Er erhält deine Geräteart und die besuchten Seiten.",
+      "de-einfach": "Für Statistiken nutzen wir ZählMal. ZählMal bekommt deine Geräteart und die Seiten, die du besuchst."
+    },
+    {
+      "category": "zweck",
+      "de": "Deine Handynummer nutzen wir, um dich bei Spielverschiebungen per SMS zu informieren, falls du sie angibst.",
+      "de-einfach": "Wenn du deine Handynummer angibst, schicken wir dir eine SMS, wenn ein Spiel verschoben wird."
+    },
+    {
+      "category": "rechte",
+      "de": "Du kannst Auskunft über deine gespeicherten Daten verlangen und sie löschen lassen. Schreibe dazu an datenschutz@turnierplaner.example.",
+      "de-einfach": "Du kannst fragen, welche Daten wir von dir haben. Du kannst sie löschen lassen. Schreibe an datenschutz@turnierplaner.example."
+    }
+  ],
+  "categories": {
+    "zweck": "Zweck",
+    "empfaenger": "Empfänger",
+    "dauer": "Speicherdauer",
+    "rechte": "Deine Möglichkeiten"
+  },
+  "addresses": [
+    {
+      "url": "https://turnierplaner.example/anmelden",
+      "secure": true,
+      "verdict": "ok"
+    },
+    {
+      "url": "http://turnierplaner.example/anmelden",
+      "secure": false,
+      "verdict": "unverschluesselt"
+    },
+    {
+      "url": "https://turnierp1aner.example/anmelden",
+      "secure": true,
+      "verdict": "falsch"
+    }
+  ],
+  "verdicts": {
+    "ok": "Passwort eingeben",
+    "unverschluesselt": "Nicht eingeben: Übertragung ist nicht verschlüsselt",
+    "falsch": "Nicht eingeben: falsche Adresse"
+  },
+  "correctAnswer": 1,
+  "language": {
+    "de": {
+      "intro": "Noa will beim Online-Turnier des Jugendtreffs mitspielen. Die Anmeldung läuft über die Plattform „Turnierplaner“. Was Noa dort angibt und anklickt, entscheidet, wer Noas Daten bekommt. Du hilfst Noa, sich sicher und sparsam anzumelden, und schreibst ein Infoblatt für jüngere Mitglieder.",
+      "goal": "Ich kann erklären, welche Daten ein Internetdienst erhält und wohin sie fließen, und passende Schutzmaßnahmen begründen.",
+      "discover": "Das Anmeldeformular fragt sechs Angaben ab. Personenbezogene Daten sind alle Angaben, mit denen man eine Person erkennen kann, zum Beispiel Name, E-Mail-Adresse, Geburtsdatum, Wohnort oder ein Foto. Welche Angaben braucht der Turnierplaner wirklich, damit Noa mitspielen kann?",
+      "estimate": "Deine Vermutung: Welche Angaben sind nötig?",
+      "understand": [
+        "Personenbezogene Daten verraten, wer du bist oder wo du bist. Gib nur an, was ein Dienst für seinen Zweck wirklich braucht. Freiwillige Felder darfst du leer lassen.",
+        "Cookies sind kleine Dateien, die eine Webseite auf deinem Gerät speichert. Notwendige Cookies braucht die Seite zum Funktionieren. Für zusätzliche Cookies wie Statistik oder Werbung muss die Seite vorher deine Einwilligung einholen. Du darfst sie ablehnen.",
+        "Die Datenschutzerklärung beschreibt, welche Daten gespeichert werden, wozu, wer sie erhält, wie lange sie bleiben und welche Möglichkeiten du hast. Du findest sie meist ganz unten auf der Seite.",
+        "Beginnt die Adresse mit https und zeigt der Browser ein Schloss, werden die Daten verschlüsselt übertragen. Das Schloss sagt aber nicht, ob die Seite echt ist. Prüfe deshalb auch den Namen in der Adresse."
+      ],
+      "formTask": "Melde Noa an. Entscheide bei jedem Feld, ob Noas Angabe eingetragen wird. Die Angaben sind ausgedacht. Gib in dieser Übung nie deine eigenen Daten ein.",
+      "cookieTask": "Nach dem Absenden erscheint ein Cookie-Hinweis. Stelle die Cookies so ein, wie du es Noa empfehlen würdest. Das Bild darunter zeigt, wohin Noas Daten dann fließen.",
+      "policyTask": "Ordne jeden Abschnitt der Datenschutzerklärung zu: Geht es um den Zweck, die Empfänger, die Speicherdauer oder Noas Möglichkeiten?",
+      "addressTask": "Noa bekommt drei Links zur Anmeldung. Entscheide für jede Adresszeile, ob Noa dort ein Passwort eingeben sollte.",
+      "apply": "Lio meint: „Am besten klickt man immer auf ‚Alle akzeptieren‘. Das spart Zeit und schadet nicht.“ Beurteile Lios Aussage in drei Sätzen. Nenne dabei mindestens einen Empfänger, der dann Daten bekommt.",
+      "product": "Schreibe ein kurzes Infoblatt für jüngere Mitglieder des Jugendtreffs. Beschreibe Noas Datenfluss: Welche Daten hat Noa angegeben und wer erhält welche Daten? Erkläre zwei Schutzmaßnahmen und begründe, wovor sie schützen.",
+      "criteria": [
+        "Ich nenne die Daten, die Noa angegeben hat.",
+        "Ich nenne mindestens zwei Empfänger und welche Daten sie erhalten.",
+        "Ich erkläre zwei Schutzmaßnahmen.",
+        "Ich begründe bei jeder Maßnahme, wovor sie schützt."
+      ],
+      "check": "In der Adresszeile ist ein Schloss zu sehen. Was bedeutet das?",
+      "options": [
+        "Die Seite ist auf jeden Fall vertrauenswürdig.",
+        "Die Daten werden verschlüsselt übertragen.",
+        "Die Seite speichert keine Cookies."
+      ],
+      "summary": "Gib nur die Daten an, die ein Dienst für seinen Zweck braucht. Lehne zusätzliche Cookies ab, wenn du nicht willst, dass weitere Firmen Daten erhalten. Die Datenschutzerklärung zeigt Zweck, Empfänger, Speicherdauer und deine Möglichkeiten. Ein Schloss in der Adresszeile bedeutet Verschlüsselung, nicht Echtheit.",
+      "levels": {
+        "basis": "Frage bei jedem Feld und jedem Cookie: Braucht der Turnierplaner das, damit Noa mitspielen kann? Satzanfänge für das Infoblatt: „Noa hat … angegeben.“, „Diese Daten gehen an …“, „Schütze dich, indem du …, weil …“.",
+        "standard": "Begründe jede Entscheidung mit dem Zweck aus der Datenschutzerklärung und nenne, wer die Daten erhält.",
+        "profi": "Probiere aus, welche Empfänger dazukommen, wenn Noa alle Cookies akzeptiert und das Geburtsdatum angibt. Erkläre, was ein Werbenetzwerk aus Alter, Interessen und besuchten Seiten schließen könnte."
+      },
+      "flow": {
+        "device": "Noas Tablet",
+        "server": "Turnierplaner",
+        "off": "erhält nichts",
+        "lock": "verschlüsselt (https)",
+        "consequences": "Folgen für Noa",
+        "ads": "Werbung passend zu Noas Interessen auf anderen Seiten",
+        "mails": "Werbe-Mails von Partnerfirmen",
+        "none": "Keine Weitergabe an weitere Firmen. Nur der Turnierplaner erhält Noas Anmeldedaten."
+      }
+    },
+    "de-einfach": {
+      "intro": "Noa will beim Online-Turnier vom Jugendtreff mitspielen. Die Anmeldung geht über die Seite „Turnierplaner“. Was Noa dort angibt und anklickt, ist wichtig. Es bestimmt, wer Noas Daten bekommt. Hilf Noa. Schreibe dann ein Infoblatt für jüngere Kinder.",
+      "goal": "Ich kann erklären, welche Daten eine Seite bekommt und wohin sie gehen. Ich kann sagen, wie man sich schützt.",
+      "discover": "Die Anmeldung fragt sechs Angaben. Personenbezogene Daten zeigen, wer du bist. Zum Beispiel Name, E-Mail, Geburtstag, Wohnort oder Foto. Welche Angaben braucht der Turnierplaner wirklich?",
+      "estimate": "Was denkst du: Welche Angaben sind nötig?",
+      "understand": [
+        "Personenbezogene Daten zeigen, wer du bist oder wo du bist. Gib nur an, was die Seite wirklich braucht. Freiwillige Felder darfst du leer lassen.",
+        "Cookies sind kleine Dateien auf deinem Gerät. Notwendige Cookies braucht die Seite. Für andere Cookies muss die Seite dich vorher fragen. Du darfst Nein sagen.",
+        "In der Datenschutzerklärung steht: Welche Daten? Wozu? Wer bekommt sie? Wie lange? Was darfst du tun? Du findest sie meist ganz unten auf der Seite.",
+        "Steht vorne https und siehst du ein Schloss, sind die Daten verschlüsselt. Das Schloss sagt nicht, ob die Seite echt ist. Prüfe auch den Namen in der Adresse."
+      ],
+      "formTask": "Melde Noa an. Entscheide bei jedem Feld: Trage ich Noas Angabe ein? Die Angaben sind ausgedacht. Gib hier nie deine eigenen Daten ein.",
+      "cookieTask": "Danach kommt ein Cookie-Hinweis. Stelle die Cookies so ein, wie du es Noa raten würdest. Das Bild zeigt, wohin Noas Daten dann gehen.",
+      "policyTask": "Lies jeden Teil der Datenschutzerklärung. Geht es um den Zweck, die Empfänger, die Dauer oder um Noas Möglichkeiten?",
+      "addressTask": "Noa bekommt drei Links. Soll Noa dort ein Passwort eingeben?",
+      "apply": "Lio sagt: „Ich klicke immer auf ‚Alle akzeptieren‘. Das geht schnell und schadet nicht.“ Hat Lio recht? Schreibe drei Sätze. Nenne eine Firma, die dann Daten bekommt.",
+      "product": "Schreibe ein Infoblatt für jüngere Kinder im Jugendtreff. Welche Daten hat Noa angegeben? Wer bekommt welche Daten? Nenne zwei Wege, wie man sich schützt. Sage, wovor sie schützen.",
+      "criteria": [
+        "Ich nenne Noas Daten.",
+        "Ich nenne zwei Empfänger und ihre Daten.",
+        "Ich nenne zwei Wege, wie man sich schützt.",
+        "Ich sage, wovor jeder Weg schützt."
+      ],
+      "check": "In der Adresse ist ein Schloss. Was heißt das?",
+      "options": [
+        "Die Seite ist sicher echt.",
+        "Die Daten werden verschlüsselt geschickt.",
+        "Die Seite speichert keine Cookies."
+      ],
+      "summary": "Gib nur Daten an, die nötig sind. Sag Nein zu zusätzlichen Cookies, wenn du keine Weitergabe willst. In der Datenschutzerklärung stehen Zweck, Empfänger, Dauer und deine Möglichkeiten. Das Schloss heißt: verschlüsselt. Es heißt nicht: echt.",
+      "levels": {
+        "basis": "Frage bei jedem Feld und jedem Cookie: Braucht der Turnierplaner das? Satzanfänge: „Noa hat … angegeben.“, „Diese Daten gehen an …“, „Schütze dich, indem du …, weil …“.",
+        "standard": "Begründe jede Wahl mit dem Zweck aus der Datenschutzerklärung. Sage, wer die Daten bekommt.",
+        "profi": "Was passiert, wenn Noa alle Cookies akzeptiert und den Geburtstag angibt? Was kann eine Werbefirma daraus über Noa erfahren?"
+      },
+      "flow": {
+        "device": "Noas Tablet",
+        "server": "Turnierplaner",
+        "off": "bekommt nichts",
+        "lock": "verschlüsselt (https)",
+        "consequences": "Was das für Noa heißt",
+        "ads": "Werbung zu Noas Interessen auf anderen Seiten",
+        "mails": "Werbe-Mails von anderen Firmen",
+        "none": "Keine anderen Firmen bekommen Daten. Nur der Turnierplaner hat Noas Anmeldung."
+      }
+    }
+  },
+  "hints": {
+    "sparsam": {
+      "de": [
+        "Ziel: Noa soll mitspielen können, ohne mehr zu verraten als nötig. Welche Felder sind als Pflicht markiert?",
+        "Frage bei jedem freiwilligen Feld: Wofür würde der Turnierplaner diese Angabe nutzen, und braucht Noa das?",
+        "Ähnliches Beispiel: Für eine Bibliothekskarte braucht die Bücherei Name und Adresse, aber kein Foto und keine Hobbys. Übertrage diese Überlegung auf Noas freiwillige Felder."
+      ],
+      "de-einfach": [
+        "Noa soll mitspielen. Aber nicht zu viel verraten. Welche Felder sind Pflicht?",
+        "Frage bei jedem freiwilligen Feld: Braucht der Turnierplaner das?",
+        "Beispiel: Für einen Bücherei-Ausweis braucht man Name und Adresse. Kein Foto. Keine Hobbys. Mach das jetzt für Noa."
+      ]
+    },
+    "cookies": {
+      "de": [
+        "Schau auf das Bild zum Datenfluss. Wer bekommt bei deiner Auswahl Daten von Noa?",
+        "Notwendige Cookies braucht die Seite. Alle anderen sind freiwillig. Lies bei jedem, wozu er da ist.",
+        "Schalte einen zusätzlichen Cookie nach dem anderen aus und beobachte, welcher Empfänger im Bild verschwindet."
+      ],
+      "de-einfach": [
+        "Schau auf das Bild. Wer bekommt Noas Daten?",
+        "Notwendige Cookies braucht die Seite. Die anderen sind freiwillig. Lies, wozu sie da sind.",
+        "Schalte einen Cookie nach dem anderen aus. Welche Firma verschwindet im Bild?"
+      ]
+    },
+    "erklaerung": {
+      "de": [
+        "Lies jeden Abschnitt und frage: Beantwortet er Wozu?, Wer bekommt es?, Wie lange? oder Was darf ich tun?",
+        "Achte auf Signalwörter: „um … zu“ deutet auf den Zweck, „geben … weiter“ oder ein Firmenname auf Empfänger, eine Zeitangabe auf die Speicherdauer, „du kannst“ auf deine Möglichkeiten.",
+        "Ähnliches Beispiel: „Wir bewahren deine Fundsachen vier Wochen auf.“ ist eine Speicherdauer, „Du kannst sie im Sekretariat abholen.“ ist eine Möglichkeit. Ordne die Abschnitte nach demselben Muster."
+      ],
+      "de-einfach": [
+        "Frage bei jedem Teil: Wozu? Wer bekommt es? Wie lange? Was darf ich tun?",
+        "Achte auf Wörter: „um … zu“ heißt Zweck. „geben weiter“ oder ein Firmenname heißt Empfänger. Eine Zeit heißt Dauer. „du kannst“ heißt Möglichkeit.",
+        "Beispiel: „Fundsachen bleiben vier Wochen hier.“ Das ist eine Dauer. „Du kannst sie abholen.“ Das ist eine Möglichkeit. Ordne jetzt die Teile."
+      ]
+    },
+    "adresse": {
+      "de": [
+        "Schau dir jede Adresszeile genau an: den Anfang, das Symbol und den Namen der Seite.",
+        "Zwei Dinge müssen stimmen: Die Übertragung ist verschlüsselt und der Name der Seite ist genau richtig.",
+        "Vergleiche die Namen Buchstabe für Buchstabe mit „turnierplaner“. Prüfe dann, wo https mit Schloss steht."
+      ],
+      "de-einfach": [
+        "Schau dir jede Adresse genau an: Anfang, Symbol, Name.",
+        "Zwei Dinge müssen stimmen: verschlüsselt und der richtige Name.",
+        "Vergleiche jeden Buchstaben mit „turnierplaner“. Wo steht https mit Schloss?"
+      ]
+    },
+    "transfer": {
+      "de": [
+        "Ziel: Du prüfst, ob Lios Aussage stimmt. Was passiert mit Noas Daten, wenn alle Cookies akzeptiert sind?",
+        "Schau im Datenfluss-Bild nach, welche Empfänger bei „Alle akzeptieren“ dazukommen und welche Daten sie erhalten.",
+        "Ähnliches Beispiel: „Ich unterschreibe jeden Vertrag ohne Lesen, das spart Zeit.“ Was kann man dagegen sagen? Übertrage das auf Lios Aussage und nenne einen Empfänger."
+      ],
+      "de-einfach": [
+        "Stimmt Lios Satz? Was passiert mit den Daten, wenn alle Cookies an sind?",
+        "Schau im Bild: Welche Firmen kommen bei „Alle akzeptieren“ dazu?",
+        "Beispiel: „Ich unterschreibe alles ohne Lesen. Das spart Zeit.“ Was spricht dagegen? Mach das für Lios Satz."
+      ]
+    },
+    "produkt": {
+      "de": [
+        "Gehe die vier Kriterien einzeln durch. Welches erfüllt dein Infoblatt schon?",
+        "Nimm das Datenfluss-Bild als Vorlage: Schreibe zu jedem Empfänger, welche Daten er erhält.",
+        "Für die Schutzmaßnahmen: Denke an das Formular, die Cookie-Auswahl und die Adresszeile. Schreibe zu jeder Maßnahme, welches Risiko sie verhindert."
+      ],
+      "de-einfach": [
+        "Lies die vier Punkte. Welche hast du schon?",
+        "Nimm das Bild als Hilfe. Schreibe zu jeder Firma, welche Daten sie bekommt.",
+        "Denke an das Formular, die Cookies und die Adresse. Wovor schützt jeder Schritt?"
+      ]
+    }
+  },
+  "bonus": [
+    {
+      "id": "standort",
+      "section": "apply",
+      "reward": "tarnkappe",
+      "title": {
+        "de": "Versteckten Empfänger finden",
+        "de-einfach": "Versteckte Firma finden"
+      },
+      "rewardLabel": {
+        "de": "Tarnkappe",
+        "de-einfach": "Tarnkappe"
+      },
+      "task": {
+        "de": "Noa will zusätzlich die Fan-App „KickFan“ nutzen. Lies den Auszug aus ihrer Datenschutzerklärung. Welche Firma erhält Noas Standort?",
+        "de-einfach": "Noa will auch die App „KickFan“ nutzen. Lies den Text. Welche Firma bekommt Noas Standort?"
+      }
+    }
+  ],
+  "bonusPolicy": {
+    "de": [
+      "Die Wetteranzeige von WetterWolke zeigt dir das Wetter für den Ort, den du selbst eintippst.",
+      "Damit wir dir Turniere in deiner Nähe vorschlagen können, übermitteln wir deinen Standort an unseren Kartendienst KartoPlus.",
+      "Deine Fotos speichern wir bei BildBox, bis du sie löschst."
+    ],
+    "de-einfach": [
+      "WetterWolke zeigt das Wetter für den Ort, den du selbst eintippst.",
+      "Wir schlagen dir Turniere in deiner Nähe vor. Dafür schicken wir deinen Standort an die Karten-Firma KartoPlus.",
+      "Deine Fotos speichern wir bei BildBox, bis du sie löschst."
+    ]
+  },
+  "bonusOptions": [
+    "WetterWolke",
+    "KartoPlus",
+    "BildBox"
+  ],
+  "bonusAnswer": 1
+}

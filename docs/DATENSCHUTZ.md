@@ -1,0 +1,18 @@
+# Datenschutzkonzept
+
+Stand 1. Dezember 2026. Vor dem Pilot prüft die Schulleitung mit dem zuständigen Datenschutzbeauftragten Zweck, Erforderlichkeit, Verantwortlichkeit, konkrete schulrechtliche Grundlage und Freigabe. Für öffentliche bayerische Schulen sind insbesondere Art. 85 BayEUG, § 46 BaySchO samt einschlägigen Anlagen, BayDSG und DSGVO zu prüfen. Nutzung als Lernplattform und Führung benoteter Leistungsdaten werden getrennt bewertet. Eine Freigabe für eine andere Plattform lässt sich nicht pauschal übertragen. [BayEUG Art. 85](https://www.gesetze-bayern.de/Content/Document/BayEUG-85) · [BaySchO § 46](https://www.gesetze-bayern.de/Content/Document/BaySchO2016-46) · [Anlage 1](https://www.gesetze-bayern.de/Content/Document/BaySchO2016-ANL_1) · [Anlage 2](https://www.gesetze-bayern.de/Content/Document/BaySchO2016-ANL_2) · [DSGVO](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+
+| Verarbeitung | Daten und Zweck | Schutz und Frist |
+| --- | --- | --- |
+| Schülerkonto | Zufallskennung, Klassenbezug, PIN-Hash und Status zur Anmeldung | Zuordnungstabelle verbleibt bei der Lehrkraft. Konto und Zuordnung zum Schuljahresende prüfen |
+| Lernbetrieb | Zuweisungen, Lernstand, Antworten und XP für Unterricht | Klassengrenze, minimierte Protokolle, getrennte Frist für Rohantworten und Nachweise |
+| Leistungsnachweis | Eingaben, Zeiten, Bewertung, Freigabe und minimale Auditdaten | Berechtigte Lehrkraft, Frist je Datenart und Verfahren. Schulrechtliche Aufbewahrung vor Löschung prüfen |
+| Sicherheit und Betrieb | Zugriffs- und Ereignismetriken, kurzlebige Limits | Keine Antworttexte oder Secrets in Logs. IP-Verarbeitung minimieren. Frist und Rechte separat festlegen |
+| Exporte | Pseudonyme Übersichten sowie kurzlebige Erstausgabe von Zugangskarten | Download direkt an berechtigte Lehrkraft, kein dauerhafter Serverexport. Sichere Aufbewahrung und Vernichtung außerhalb der Plattform |
+| Backups | Verschlüsselte Sicherung zur Wiederherstellung | Separater Zugriff, Ablauf und getesteter Restore mit erneuter Anwendung aktueller Löschvorgaben |
+
+Schülernamen, Kontaktdaten, Geburtsdaten, Wohnadressen, Diagnosen, Nationalitäten, Herkunftsdaten und Gerätefingerabdrücke werden nicht als Felder erfasst. Freitext und Projekte können trotzdem versehentlich identifizierbare Angaben enthalten. Aufgaben verwenden fiktive Daten und die Oberfläche fordert zur Datenminimierung auf. Freitextinhalte werden vor dem Pilot hinsichtlich Erforderlichkeit und Entfernung geprüft. Pseudonyme Daten bleiben personenbezogen.
+
+HTTPS, sichere Cookies und MFA für Schuladministration und Lehrkräfte sind Pflicht. Die Redaktion erhält ebenfalls MFA. Kurze Initial-PINs sind nur in Verbindung mit zufälliger Kennung und Rate-Limits vertretbar. Vorgesehen sind zufällig generierte achtstellige Initial-PINs, erzwungene Rotation beim Reset, Argon2id und kombinierte Limits je Konto und kurzlebigem Netzsignal. Keine Tracker, Analysedienste oder externen Schrift-, Übersetzungs- und Sprachdienste. Vorlesen ist nur bei nachweislich lokaler Stimme verfügbar.
+
+Vor Freigabe erforderlich sind Verzeichnis der Verarbeitungstätigkeiten, Datenschutzhinweise, Prüfung der Rechtsgrundlage pro Zweck, Auftragsverarbeitung und Unterauftragnehmer, Datenschutz-Folgenabschätzungsprüfung, Betroffenenrechte, Melde- und Löschverfahren sowie schriftliche Freigabe. Die Schule identifiziert Betroffene über ihre externe Zuordnung. Exporte, Berichtigung und Löschung laufen über einen dokumentierten autorisierten Vorgang. Fristen erhalten bis zur schulischen Entscheidung keine pauschalen Rechtswerte. Nach Restore werden Löschvorgänge nachgezogen. In GitHub, Codex, Claude Code und Testsystemen sind ausschließlich synthetische Schülerdaten zulässig.

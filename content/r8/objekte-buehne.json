@@ -1,0 +1,297 @@
+{
+  "id": "P1",
+  "version": 1,
+  "title": "Bit und Kiki auf der Bühne",
+  "competencies": ["R8-3-K1"],
+  "topics": ["R8-3-I1"],
+  "prerequisites": [],
+  "duration": "60–90 Minuten",
+  "badge": { "de": "Objektprofi", "de-einfach": "Objektprofi" },
+  "milestones": [
+    { "id": "vermutung", "section": "discover", "xp": 10, "de": "Reihenfolge vorhersagen und testen", "de-einfach": "Reihenfolge testen" },
+    { "id": "objektkarte", "section": "practice", "xp": 10, "de": "Objektkarten aus der Bühne ergänzen", "de-einfach": "Objektkarten ergänzen" },
+    { "id": "vorhersage", "section": "practice", "xp": 15, "de": "Zustand nach einer Sequenz vorhersagen", "de-einfach": "Werte vorhersagen" },
+    { "id": "ziel", "section": "practice", "xp": 20, "de": "Bit mit einer eigenen Sequenz zum Tor bringen", "de-einfach": "Bit zum Tor bringen" },
+    { "id": "zwei", "section": "practice", "xp": 15, "de": "Kiki beim Antippen verändern", "de-einfach": "Kiki verändern" },
+    { "id": "fehler", "section": "apply", "xp": 10, "de": "Fehler in Kikis Programm finden und verbessern", "de-einfach": "Fehler verbessern" },
+    { "id": "produkt", "section": "check", "xp": 10, "de": "Eigene Mini-Show mit Zustandsprotokoll", "de-einfach": "Eigene Mini-Show" },
+    { "id": "quiz", "section": "check", "xp": 10, "de": "Wissenscheck lösen", "de-einfach": "Wissenscheck lösen" }
+  ],
+  "bonus": [
+    {
+      "id": "quadrat",
+      "section": "practice",
+      "reward": "propeller",
+      "title": { "de": "Bit läuft ein Quadrat", "de-einfach": "Bit läuft ein Quadrat" },
+      "rewardLabel": { "de": "Propellermütze", "de-einfach": "Propellermütze" },
+      "task": {
+        "de": "Bit soll ein Quadrat ablaufen und am Ende genau wie am Anfang stehen: gleicher Ort und gleiche Blickrichtung. Jede Seite ist mindestens 40 Schritte lang.",
+        "de-einfach": "Bit läuft ein Quadrat. Am Ende steht Bit wieder am Start und schaut nach rechts. Jede Seite hat mindestens 40 Schritte."
+      }
+    }
+  ],
+  "sprites": {
+    "bit": { "name": "Bit", "x": -120, "y": -60, "direction": 90, "size": 100, "costume": "Bit winkt nicht", "costumes": ["Bit winkt nicht", "Bit winkt"], "visible": true, "color": 0 },
+    "kiki": { "name": "Kiki", "x": 120, "y": 60, "direction": 90, "size": 100, "costume": "Kiki sitzt", "costumes": ["Kiki sitzt", "Kiki fliegt"], "visible": true, "color": 0 }
+  },
+  "discover": {
+    "start": { "x": -150, "y": -60 },
+    "target": { "x": 0, "y": 90, "label": "Tor" },
+    "programs": [
+      [{ "op": "move", "steps": 150 }, { "op": "turnLeft", "degrees": 90 }, { "op": "move", "steps": 150 }],
+      [{ "op": "move", "steps": 150 }, { "op": "move", "steps": 150 }, { "op": "turnLeft", "degrees": 90 }]
+    ]
+  },
+  "cardTask": { "Bit": { "x": -120, "y": -60 }, "Kiki": { "x": 120, "y": 60 }, "tolerance": 10 },
+  "predict": {
+    "start": { "x": 0, "y": 0 },
+    "program": [
+      { "op": "move", "steps": 60 },
+      { "op": "turnRight", "degrees": 90 },
+      { "op": "move", "steps": 60 },
+      { "op": "changeSize", "by": 50 },
+      { "op": "sayFor", "text": "Fertig!", "secs": 2 }
+    ],
+    "ask": ["x", "y", "direction", "size"]
+  },
+  "goal": { "target": { "x": 120, "y": 120, "label": "Tor" }, "tolerance": 12 },
+  "debug": {
+    "start": { "x": 120, "y": -60 },
+    "nest": { "x": -120, "y": 120, "label": "Nest" },
+    "program": [
+      { "op": "switchCostume", "costume": "Kiki fliegt" },
+      { "op": "turnLeft", "degrees": 90 },
+      { "op": "move", "steps": 180 },
+      { "op": "turnRight", "degrees": 90 },
+      { "op": "move", "steps": 240 },
+      { "op": "switchCostume", "costume": "Kiki sitzt" },
+      { "op": "sayFor", "text": "Zuhause!", "secs": 2 }
+    ],
+    "tolerance": 12
+  },
+  "toolboxes": {
+    "goal": ["event_whenflagclicked", "motion_movesteps", "motion_turnright", "motion_turnleft", "looks_sayforsecs", "looks_say", "control_wait"],
+    "two": ["event_whenflagclicked", "event_whenthisspriteclicked", "motion_movesteps", "motion_turnright", "motion_turnleft", "motion_changexby", "motion_changeyby", "looks_sayforsecs", "looks_say", "looks_switchcostumeto", "looks_nextcostume", "looks_changesizeby", "looks_setsizeto", "looks_changeeffectby", "control_wait"],
+    "debug": ["event_whenflagclicked", "motion_movesteps", "motion_turnright", "motion_turnleft", "looks_switchcostumeto", "looks_nextcostume", "looks_sayforsecs", "looks_say", "control_wait"],
+    "show": ["event_whenflagclicked", "event_whenthisspriteclicked", "motion_movesteps", "motion_turnright", "motion_turnleft", "motion_gotoxy", "motion_changexby", "motion_setx", "motion_changeyby", "motion_sety", "motion_pointindirection", "looks_sayforsecs", "looks_say", "looks_switchcostumeto", "looks_nextcostume", "looks_changesizeby", "looks_setsizeto", "looks_changeeffectby", "looks_show", "looks_hide", "control_wait"]
+  },
+  "correctAnswer": 1,
+  "language": {
+    "de": {
+      "intro": "Die Medien-AG baut für das Schulfest eine kleine Show mit zwei Figuren: dem Roboter Bit und dem Vogel Kiki. Du programmierst sie mit Blöcken, die genauso heißen und aussehen wie in Scratch.",
+      "goal": "Ich kann Objekte mit ihren Attributen beschreiben, mit Methoden gezielt verändern und erklären, wie sich Attributwerte durch eine Sequenz ändern.",
+      "discover": "Bit steht links unten und schaut nach rechts. Er soll durch das Tor oben in der Mitte. Beide Programme haben dieselben drei Blöcke, nur in anderer Reihenfolge.",
+      "estimate": "Welches Programm bringt Bit zum Tor? Entscheide dich, dann probiere aus.",
+      "options": ["Programm A: gehen, drehen, gehen", "Programm B: gehen, gehen, drehen"],
+      "showProgram": "Programm ansehen",
+      "discoverHit": "Bit steht im Tor. Die Reihenfolge der Blöcke war passend.",
+      "discoverMiss": "Bit hat das Tor verfehlt und steht bei x: {x}, y: {y}. Gleiche Blöcke, andere Reihenfolge, anderes Ergebnis.",
+      "understand": [
+        "Bit und Kiki sind Objekte. Beide gehören zur Klasse FIGUR. Die Klasse ist der Bauplan, jedes Objekt hat einen eindeutigen Namen.",
+        "Attribute beschreiben ein Objekt, zum Beispiel x-Position, y-Position, Richtung, Größe und Kostüm. Jedes Objekt hat dafür eigene Attributwerte.",
+        "Methoden sind Anweisungen an ein Objekt, etwa „gehe 10er Schritt“ oder „ändere Größe um 10“. Methoden verändern Attributwerte.",
+        "Eine Sequenz ist eine Folge von Anweisungen. Sie wird von oben nach unten ausgeführt. Die Reihenfolge bestimmt das Ergebnis.",
+        "Die Bühne ist 480 Schritte breit und 360 hoch. Die Mitte hat x: 0 und y: 0. Nach rechts wird x größer, nach oben wird y größer.",
+        "Richtung 90 heißt nach rechts, 0 nach oben, -90 nach links und 180 nach unten. „drehe dich ↻“ dreht im Uhrzeigersinn."
+      ],
+      "classCard": { "name": "FIGUR", "attributes": "x-Position, y-Position, Richtung, Größe, Kostüm, sichtbar, Farbeffekt", "methods": "gehe …er Schritt, drehe dich, gehe zu x: y:, sage, wechsle zu Kostüm, ändere Größe, ändere Effekt Farbe, zeige dich, verstecke dich" },
+      "cardNote": "Klassenkarte mit eckigen Ecken, Objektkarten mit runden Ecken.",
+      "levels": {
+        "basis": "Nutze die Ablaufspur unter der Bühne. Sie zeigt nach jedem Block, welcher Attributwert sich geändert hat. Probiere mit „Einzelschritt“ Block für Block aus.",
+        "standard": "Sage vor jedem Start voraus, wo die Figur landet, und vergleiche dann mit der Objektkarte.",
+        "profi": "Löse die Aufgaben mit möglichst wenigen Blöcken und begründe, warum keiner fehlt und keiner zu viel ist."
+      },
+      "cardTask": "Lies auf der Bühne ab, wo Bit und Kiki stehen, und ergänze ihre Objektkarten. Tippe auf die Bühne, um Koordinaten zu sehen.",
+      "cardOk": "Richtig. Beide Objekte gehören zur Klasse FIGUR, haben aber verschiedene Attributwerte.",
+      "cardWrong": "Noch nicht ganz. Prüfe die rot markierten Werte. Zuerst x (waagerecht), dann y (senkrecht).",
+      "predictTask": "Bit steht in der Mitte (x: 0, y: 0) und schaut nach rechts. Lies das Programm und sage voraus, welche Werte Bits Objektkarte danach zeigt.",
+      "predictOk": "Alle vier Werte stimmen. Du kannst eine Sequenz im Kopf ausführen.",
+      "predictWrong": "{count} von 4 Werten stimmen. Starte das Programm im Einzelschritt und beobachte, nach welchem Block die Objektkarte anders aussieht als gedacht.",
+      "goalTask": "Bit startet links unten und schaut nach rechts. Baue unter den gelben Startblock eine Sequenz, die Bit genau ins Tor rechts oben bringt (x: 120, y: 120). Der Block „gehe zu x: y:“ ist hier nicht erlaubt.",
+      "goalOk": "Bit steht im Tor!",
+      "goalWrong": "Bit steht bei x: {x}, y: {y}. Das Tor ist bei x: 120, y: 120.",
+      "twoTask": "Jetzt bekommt Kiki eigene Skripte. Wenn man Kiki auf der Bühne antippt, soll sich Kikis Aussehen verändern, etwa Kostüm, Größe oder Farbe. Wähle oben Kiki, baue das Skript und tippe dann Kiki auf der Bühne an.",
+      "twoOk": "Kiki reagiert auf Antippen. Geändert hat sich: {changed}.",
+      "twoWrong": "Kiki wurde angetippt, aber Kostüm, Größe und Farbeffekt sind gleich geblieben.",
+      "debugTask": "Kiki soll zum Nest links oben fliegen und dort „Zuhause!“ sagen. Ein Block im Programm ist falsch. Starte, beobachte die Objektkarte und verbessere den Fehler.",
+      "debugOk": "Kiki ist im Nest. Gut gefunden!",
+      "debugWrong": "Kiki landet bei x: {x}, y: {y}, nicht im Nest. Welcher Block schickt Kiki in die falsche Richtung?",
+      "product": "Programmiere eine kurze Show für das Schulfest, in der sich Bit und Kiki beide verändern. Starte sie mit der grünen Fahne. Das Zustandsprotokoll zeigt die Objektkarten vorher und nachher. Erkläre an einem Beispiel, welche Methode welches Attribut verändert hat.",
+      "explainLabel": "Deine Erklärung",
+      "explainPlaceholder": "Zum Beispiel: Der Block „gehe …er Schritt“ hat bei Bit die x-Position von … auf … geändert, weil …",
+      "protocol": "Zustandsprotokoll deiner letzten Show",
+      "protocolEmpty": "Starte deine Show mit der grünen Fahne, dann erscheint hier das Protokoll.",
+      "criteria": [
+        "Beide Objekte haben sich verändert.",
+        "Die Show hat mindestens 4 Anweisungen.",
+        "Mindestens 3 verschiedene Attribute haben sich geändert.",
+        "Die Erklärung nennt ein Attribut und eine Methode.",
+        "Ich habe erklärt, warum sich der Wert so verändert hat."
+      ],
+      "apply": "Programm von Kiki",
+      "check": "Welche Aussage stimmt?",
+      "options2": [
+        "Eine Methode legt fest, wie eine Figur heißt.",
+        "Methoden verändern Attributwerte eines Objekts, zum Beispiel die x-Position.",
+        "Zwei Objekte derselben Klasse haben immer dieselben Attributwerte.",
+        "Die Reihenfolge der Blöcke in einer Sequenz ist egal."
+      ],
+      "quizOk": "Richtig. Methoden verändern Attributwerte.",
+      "quizWrong": "Denke an Bit und Kiki: gleiche Klasse, verschiedene Werte. Und was haben die Blöcke mit den Werten auf der Objektkarte gemacht?",
+      "bonusOk": "Bit ist ein Quadrat gelaufen und steht wieder am Start.",
+      "bonusWrong": "Noch nicht. Bit muss vier Seiten laufen und am Ende bei x: 0, y: 0 nach rechts schauen.",
+      "summary": "Objekte wie Bit und Kiki gehören zu einer Klasse und haben eigene Attributwerte. Methoden verändern diese Werte. In einer Sequenz laufen die Anweisungen nacheinander, deshalb entscheidet die Reihenfolge über das Ergebnis. Mit Einzelschritt und Objektkarte kannst du jede Änderung nachverfolgen. Die Blöcke heißen genauso wie in Scratch, du kannst also dort weitermachen."
+    },
+    "de-einfach": {
+      "intro": "Die Medien-AG macht eine Show für das Schulfest. Es gibt zwei Figuren: den Roboter Bit und den Vogel Kiki. Du programmierst sie mit Blöcken. Die Blöcke sind wie in Scratch.",
+      "goal": "Ich kann Objekte beschreiben. Ich kann sie mit Methoden verändern. Ich kann sagen, wie sich die Werte ändern.",
+      "discover": "Bit steht links unten. Bit schaut nach rechts. Bit soll ins Tor oben in der Mitte. Beide Programme haben die gleichen Blöcke. Nur die Reihenfolge ist anders.",
+      "estimate": "Welches Programm bringt Bit ins Tor? Wähle. Dann probiere aus.",
+      "options": ["Programm A: gehen, drehen, gehen", "Programm B: gehen, gehen, drehen"],
+      "showProgram": "Programm ansehen",
+      "discoverHit": "Bit ist im Tor. Die Reihenfolge passt.",
+      "discoverMiss": "Bit ist nicht im Tor. Bit steht bei x: {x}, y: {y}. Gleiche Blöcke, andere Reihenfolge, anderes Ergebnis.",
+      "understand": [
+        "Bit und Kiki sind Objekte. Sie gehören zur Klasse FIGUR. Die Klasse ist der Bauplan.",
+        "Attribute beschreiben ein Objekt. Zum Beispiel: x-Position, y-Position, Richtung, Größe, Kostüm. Jedes Objekt hat eigene Werte.",
+        "Methoden sind Anweisungen. Zum Beispiel: „gehe 10er Schritt“. Methoden ändern die Werte.",
+        "Eine Sequenz ist eine Reihe von Anweisungen. Sie läuft von oben nach unten. Die Reihenfolge ist wichtig.",
+        "Die Mitte der Bühne ist x: 0, y: 0. Nach rechts wird x größer. Nach oben wird y größer.",
+        "Richtung 90 ist rechts. 0 ist oben. -90 ist links. 180 ist unten."
+      ],
+      "classCard": { "name": "FIGUR", "attributes": "x-Position, y-Position, Richtung, Größe, Kostüm, sichtbar, Farbeffekt", "methods": "gehe …er Schritt, drehe dich, gehe zu x: y:, sage, wechsle zu Kostüm, ändere Größe, ändere Effekt Farbe, zeige dich, verstecke dich" },
+      "cardNote": "Die Klassenkarte hat eckige Ecken. Objektkarten haben runde Ecken.",
+      "levels": {
+        "basis": "Unter der Bühne ist die Ablaufspur. Sie zeigt nach jedem Block den neuen Wert. Probiere „Einzelschritt“.",
+        "standard": "Sage vor dem Start: Wo landet die Figur? Dann vergleiche mit der Objektkarte.",
+        "profi": "Nimm so wenige Blöcke wie möglich. Begründe: Warum fehlt keiner?"
+      },
+      "cardTask": "Wo stehen Bit und Kiki? Lies es auf der Bühne ab. Schreibe die Werte in die Objektkarten. Tippe auf die Bühne, dann siehst du die Koordinaten.",
+      "cardOk": "Richtig. Beide sind FIGUR. Aber sie haben andere Werte.",
+      "cardWrong": "Noch nicht. Prüfe die roten Werte. Zuerst x (quer), dann y (hoch).",
+      "predictTask": "Bit steht in der Mitte (x: 0, y: 0). Bit schaut nach rechts. Lies das Programm. Welche Werte hat Bit danach?",
+      "predictOk": "Alle vier Werte stimmen.",
+      "predictWrong": "{count} von 4 Werten stimmen. Starte mit „Einzelschritt“. Schau nach jedem Block auf die Objektkarte.",
+      "goalTask": "Bit startet links unten. Bit schaut nach rechts. Baue Blöcke unter den gelben Startblock. Bit soll ins Tor rechts oben (x: 120, y: 120). Den Block „gehe zu x: y:“ gibt es hier nicht.",
+      "goalOk": "Bit ist im Tor!",
+      "goalWrong": "Bit steht bei x: {x}, y: {y}. Das Tor ist bei x: 120, y: 120.",
+      "twoTask": "Kiki bekommt eigene Blöcke. Wenn man Kiki antippt, soll Kiki anders aussehen. Zum Beispiel: anderes Kostüm, andere Größe oder andere Farbe. Wähle oben Kiki. Baue die Blöcke. Tippe dann Kiki auf der Bühne an.",
+      "twoOk": "Kiki reagiert. Geändert hat sich: {changed}.",
+      "twoWrong": "Kiki wurde angetippt. Aber Kostüm, Größe und Farbe sind gleich.",
+      "debugTask": "Kiki soll ins Nest links oben fliegen. Dort sagt Kiki „Zuhause!“. Ein Block ist falsch. Starte. Schau auf die Objektkarte. Verbessere den Fehler.",
+      "debugOk": "Kiki ist im Nest. Gut!",
+      "debugWrong": "Kiki ist bei x: {x}, y: {y}. Das ist nicht das Nest. Welcher Block dreht falsch?",
+      "product": "Programmiere eine kurze Show. Bit und Kiki sollen sich beide verändern. Starte mit der grünen Fahne. Das Protokoll zeigt die Werte vorher und nachher. Erkläre ein Beispiel: Welche Methode hat welchen Wert geändert?",
+      "explainLabel": "Deine Erklärung",
+      "explainPlaceholder": "Zum Beispiel: „gehe …er Schritt“ hat bei Bit die x-Position von … auf … geändert.",
+      "protocol": "Protokoll deiner letzten Show",
+      "protocolEmpty": "Starte deine Show mit der grünen Fahne. Dann kommt hier das Protokoll.",
+      "criteria": [
+        "Beide Objekte haben sich verändert.",
+        "Die Show hat mindestens 4 Anweisungen.",
+        "Mindestens 3 verschiedene Attribute haben sich geändert.",
+        "Die Erklärung nennt ein Attribut und eine Methode.",
+        "Ich habe erklärt, warum sich der Wert ändert."
+      ],
+      "apply": "Programm von Kiki",
+      "check": "Was ist richtig?",
+      "options2": [
+        "Eine Methode bestimmt den Namen einer Figur.",
+        "Methoden ändern Werte von einem Objekt, zum Beispiel die x-Position.",
+        "Zwei Objekte von einer Klasse haben immer die gleichen Werte.",
+        "Die Reihenfolge der Blöcke ist egal."
+      ],
+      "quizOk": "Richtig. Methoden ändern Werte.",
+      "quizWrong": "Denk an Bit und Kiki: gleiche Klasse, andere Werte. Was haben die Blöcke mit den Werten gemacht?",
+      "bonusOk": "Bit ist ein Quadrat gelaufen. Bit steht wieder am Start.",
+      "bonusWrong": "Noch nicht. Bit braucht vier Seiten. Am Ende: x: 0, y: 0, Blick nach rechts.",
+      "summary": "Bit und Kiki sind Objekte von der Klasse FIGUR. Jedes Objekt hat eigene Werte. Methoden ändern die Werte. Eine Sequenz läuft der Reihe nach. Die Reihenfolge ist wichtig. Mit Einzelschritt und Objektkarte siehst du jede Änderung. Die Blöcke sind wie in Scratch."
+    }
+  },
+  "hints": {
+    "objektkarte": {
+      "de": [
+        "Gesucht sind zwei Zahlen je Figur: wie weit links oder rechts (x) und wie weit unten oder oben (y).",
+        "Die dicken Linien sind die Achsen. Wo sie sich kreuzen, ist x: 0 und y: 0. Die Zahlen am Rand zeigen die Gitterlinien.",
+        "Fahre von der Mitte der Figur senkrecht zur x-Achse und lies x ab, dann waagerecht zur y-Achse und lies y ab. Links von der Mitte ist x negativ.",
+        "Ähnliches Beispiel: Eine Figur genau eine Gitterlinie rechts und zwei Gitterlinien unter der Mitte steht bei x: 60 und y: -120."
+      ],
+      "de-einfach": [
+        "Du brauchst zwei Zahlen: x (links oder rechts) und y (unten oder oben).",
+        "Die dicken Linien kreuzen sich in der Mitte. Dort ist x: 0, y: 0.",
+        "Links von der Mitte ist x kleiner als 0. Unter der Mitte ist y kleiner als 0.",
+        "Beispiel: eine Linie rechts, zwei Linien unten: x: 60, y: -120."
+      ]
+    },
+    "vorhersage": {
+      "de": [
+        "Gesucht ist der Zustand ganz am Ende. Gehe das Programm Block für Block durch und notiere nach jedem Block die Werte.",
+        "„gehe …er Schritt“ ändert x oder y, je nach Richtung. „drehe dich“ ändert nur die Richtung, nicht den Ort.",
+        "Nach dem ersten Block steht Bit bei x: 60. Wohin schaut Bit nach „drehe dich ↻ um 90 Grad“, wenn er vorher nach rechts geschaut hat?",
+        "Ähnliches Beispiel: Schaut eine Figur nach oben (0) und geht 30 Schritte, ändert sich nur y, und zwar um +30."
+      ],
+      "de-einfach": [
+        "Gehe Block für Block. Schreibe nach jedem Block die Werte auf.",
+        "„gehe“ ändert den Ort. „drehe dich“ ändert nur die Richtung.",
+        "Nach Block 1 ist x: 60. Bit dreht sich nach rechts herum. Wohin schaut Bit dann?",
+        "Beispiel: Figur schaut nach oben und geht 30. Dann wird y um 30 größer."
+      ]
+    },
+    "ziel": {
+      "de": [
+        "Bit muss nach rechts und nach oben. Überlege, wie viele Schritte es in jede Richtung sind.",
+        "Bit kann nur in Blickrichtung gehen. Zwischen zwei Wegstücken muss Bit sich drehen.",
+        "Von x: -120 bis x: 120 sind es 240 Schritte. Danach muss Bit nach oben schauen. Welche Drehung braucht es dafür?",
+        "Ähnliches Beispiel: Um von x: 0, y: 0 nach x: 60, y: -60 zu kommen, geht man 60 Schritte nach rechts, dreht ↻ um 90 Grad und geht 60 Schritte."
+      ],
+      "de-einfach": [
+        "Bit muss nach rechts und nach oben. Wie weit?",
+        "Bit geht nur nach vorne. Dazwischen muss Bit sich drehen.",
+        "Von -120 bis 120 sind es 240 Schritte. Dann muss Bit nach oben schauen. Wie dreht sich Bit?",
+        "Beispiel: 60 gehen, ↻ 90 Grad drehen, 60 gehen. Dann ist die Figur rechts unten."
+      ]
+    },
+    "zwei": {
+      "de": [
+        "Das Skript gehört zu Kiki, nicht zu Bit. Ist oben Kiki ausgewählt?",
+        "Ein Skript für das Antippen beginnt mit „Wenn diese Figur angeklickt wird“. Darunter kommen Blöcke aus „Aussehen“.",
+        "Ziehe zum Beispiel „wechsle zum nächsten Kostüm“ unter den gelben Startblock und tippe dann Kiki auf der Bühne an.",
+        "Ähnliches Beispiel: Ein Knopf in einer App, der beim Antippen die Farbe wechselt, hat genau so ein Skript."
+      ],
+      "de-einfach": [
+        "Die Blöcke gehören zu Kiki. Ist oben Kiki gewählt?",
+        "Oben steht „Wenn diese Figur angeklickt wird“. Darunter kommen lila Blöcke aus „Aussehen“.",
+        "Zum Beispiel: „wechsle zum nächsten Kostüm“. Dann tippe Kiki auf der Bühne an.",
+        "Beispiel: Ein Knopf wechselt beim Antippen die Farbe."
+      ]
+    },
+    "fehler": {
+      "de": [
+        "Kiki fliegt zuerst nach oben und dann nach links. Prüfe, ob jede Drehung dazu passt.",
+        "Starte im Einzelschritt und schau nach jedem Block auf die Richtung in Kikis Objektkarte.",
+        "Nach dem Flug nach oben schaut Kiki nach oben (0). Zum Nest muss Kiki nach links schauen (-90). Welche Drehung führt von 0 nach -90?",
+        "Ähnliches Beispiel: Wer im Treppenhaus links abbiegen soll und rechts abbiegt, landet am anderen Ende des Flurs."
+      ],
+      "de-einfach": [
+        "Kiki fliegt erst nach oben, dann nach links. Passt jede Drehung?",
+        "Nimm „Einzelschritt“. Schau nach jedem Block auf die Richtung.",
+        "Oben angekommen schaut Kiki nach oben (0). Zum Nest muss Kiki nach links (-90). Welche Drehung ist das?",
+        "Beispiel: Links statt rechts abbiegen bringt dich ans andere Ende."
+      ]
+    },
+    "produkt": {
+      "de": [
+        "Das Protokoll braucht eine Show, die mit der grünen Fahne startet und beide Figuren verändert.",
+        "Jede Figur braucht ein eigenes Skript mit „Wenn ⚑ angeklickt wird“. Wechsle oben zwischen Bit und Kiki.",
+        "Verändere verschiedene Attribute, zum Beispiel bei Bit die Position und bei Kiki Kostüm und Größe. Schau dann im Protokoll nach, welche Zellen markiert sind.",
+        "Ähnliches Beispiel für die Erklärung: „Der Block ‚ändere Größe um 50‘ hat bei Kiki die Größe von 100 % auf 150 % erhöht.“"
+      ],
+      "de-einfach": [
+        "Die Show startet mit der grünen Fahne. Beide Figuren müssen sich ändern.",
+        "Jede Figur braucht einen eigenen gelben Startblock. Wechsle oben zwischen Bit und Kiki.",
+        "Ändere verschiedene Werte. Zum Beispiel: Bit geht, Kiki wird größer.",
+        "Beispiel: „ändere Größe um 50“ hat Kikis Größe von 100 % auf 150 % geändert."
+      ]
+    }
+  }
+}
